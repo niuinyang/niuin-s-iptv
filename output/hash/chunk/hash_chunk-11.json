@@ -1,0 +1,3590 @@
+{
+  "https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f1fb876cf00] Unknown cover type: 0x1.\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f1fb876cf00] stream 1, offset 0x24: partial file\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f1fb876cf00] Could not find codec parameters for stream 0 (Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s): unspecified pixel format\nConsider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options\nInput #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk':\n  Metadata:\n    major_brand     : qt  \n    minor_version   : 0\n    compatible_brands: qt  \n    creation_time   : 2026-07-24T16:17:24.000000Z\n  Duration: 00:00:07.07, start: 0.000000, bitrate: 8333 kb/s\n  Stream #0:0[0x1](und): Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s, 30 fps, 30 tbr, 600 tbn (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Video\n      vendor_id       : [0][0][0][0]\n      encoder         : H.264\n  Stream #0:1[0x2](und): Audio: aac (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 2 kb/s (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Audio\n      vendor_id       : [0][0][0][0]\nStream mapping:\n  Stream #0:0 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f1fb876cf00] stream 0, offset 0x1e1636: partial file\n[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f1fb876cc40] Error during demuxing: Invalid data found when processing input\n[vf#0:0 @ 0x5f1fb8791700] Cannot determine format of input 0:0 after EOF\n[vf#0:0 @ 0x5f1fb8791700] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[vf#0:0 @ 0x5f1fb8791700] Terminating thread with return code -1094995529 (Invalid data found when processing input)\n[vost#0:0/png @ 0x5f1fb8a58580] [enc:png @ 0x5f1fb8810fc0] Could not open encoder before EOF\n[vost#0:0/png @ 0x5f1fb8a58580] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/png @ 0x5f1fb8a58580] Terminating thread with return code -22 (Invalid argument)\n[out#0/image2pipe @ 0x5f1fb8810940] Nothing was written into output file, because at least one of its streams received no packets.\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.00    \nConversion failed!"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cd09ae63f00] Unknown cover type: 0x1.\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cd09ae63f00] stream 1, offset 0x24: partial file\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cd09ae63f00] Could not find codec parameters for stream 0 (Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s): unspecified pixel format\nConsider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options\nInput #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk':\n  Metadata:\n    major_brand     : qt  \n    minor_version   : 0\n    compatible_brands: qt  \n    creation_time   : 2026-07-24T16:17:24.000000Z\n  Duration: 00:00:07.07, start: 0.000000, bitrate: 8333 kb/s\n  Stream #0:0[0x1](und): Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s, 30 fps, 30 tbr, 600 tbn (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Video\n      vendor_id       : [0][0][0][0]\n      encoder         : H.264\n  Stream #0:1[0x2](und): Audio: aac (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 2 kb/s (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Audio\n      vendor_id       : [0][0][0][0]\nStream mapping:\n  Stream #0:0 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cd09ae63f00] stream 0, offset 0x1e1636: partial file\n[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cd09ae63c40] Error during demuxing: Invalid data found when processing input\n[vf#0:0 @ 0x5cd09ae82440] Cannot determine format of input 0:0 after EOF\n[vf#0:0 @ 0x5cd09ae82440] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[vf#0:0 @ 0x5cd09ae82440] Terminating thread with return code -1094995529 (Invalid data found when processing input)\n[vost#0:0/png @ 0x5cd09b14f580] [enc:png @ 0x5cd09b193ec0] Could not open encoder before EOF\n[vost#0:0/png @ 0x5cd09b14f580] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/png @ 0x5cd09b14f580] Terminating thread with return code -22 (Invalid argument)\n[out#0/image2pipe @ 0x5cd09b17b800] Nothing was written into output file, because at least one of its streams received no packets.\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.00    \nConversion failed!"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "http://69.30.245.50/live/cctv6.m3u8": {
+    "phash": [
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687"
+    ],
+    "ahash": [
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff"
+    ],
+    "dhash": [
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0"
+    ],
+    "whash": [
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 11.062882856999977,
+      "avg_fetch_time": 1.843813809499996,
+      "success_count": 6
+    }
+  },
+  "http://204.12.221.218:8181/3m1080p/cctv15.m3u8": {
+    "phash": [
+      "c5b894467617959b",
+      "c5b894467617959b",
+      "b48e4e7266329b8d",
+      "b48e4e7266329b8d",
+      "b48e4e7266329b8d",
+      "b48e4e7266329b8d"
+    ],
+    "ahash": [
+      "f6fbca60f0303072",
+      "f6fbca60f0303072",
+      "e7ffffe7c3c3c3c3",
+      "e7ffffe7c3c3c3c3",
+      "e7ffffe7c3c3c3c3",
+      "e7ffffe7c3c3c3c3"
+    ],
+    "dhash": [
+      "361712c6e2e6d6c6",
+      "361712c6e2e6d6c6",
+      "aca4d4ce8e9e9e96",
+      "aca4d4ce8e9e9e96",
+      "aca4d4ce8e9e9e96",
+      "aca4d4ce8e9e9e96"
+    ],
+    "whash": [
+      "fefbca60f0303072",
+      "fefbca60f0303072",
+      "047f7fc7c3c3c300",
+      "047f7fc7c3c3c300",
+      "047f7fc7c3c3c300",
+      "047f7fc7c3c3c300"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 15.898340192999967,
+      "avg_fetch_time": 2.6497233654999945,
+      "success_count": 6
+    }
+  },
+  "http://69.30.245.50/live/cctv7.m3u8": {
+    "phash": [
+      "e9cd9e5eb12056e0",
+      "e9c59e5eb12056f0",
+      "ff6e30b4e541b640",
+      "d774dcaa1c49e192",
+      "d774dcaa1c49e192",
+      "d774dcaa1c49e192"
+    ],
+    "ahash": [
+      "ffffebe3ea00000f",
+      "ffffebe3ea00000f",
+      "ff8090b8bf9f48c8",
+      "fef6e400066ffdfc",
+      "fef6e400066ffdfc",
+      "fef6e400066ffdfc"
+    ],
+    "dhash": [
+      "2052d29612109f9f",
+      "2052d29612109f9f",
+      "2e2963637b7c9b9b",
+      "24ec480ecccbf9d0",
+      "24ec480ecccbf9d0",
+      "24ec480ecccbf9d0"
+    ],
+    "whash": [
+      "ffffe3e3e0000007",
+      "ffffe3e3e0000007",
+      "ff8090b8bf9f4848",
+      "fef6e0000221fdfc",
+      "fef6e0000221fdfc",
+      "fef6e0000221fdfc"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 15.770499083000118,
+      "avg_fetch_time": 2.628416513833353,
+      "success_count": 6
+    }
+  },
+  "https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d49f9bef00] Unknown cover type: 0x1.\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d49f9bef00] stream 1, offset 0x24: partial file\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d49f9bef00] Could not find codec parameters for stream 0 (Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s): unspecified pixel format\nConsider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options\nInput #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk':\n  Metadata:\n    major_brand     : qt  \n    minor_version   : 0\n    compatible_brands: qt  \n    creation_time   : 2026-07-24T16:17:24.000000Z\n  Duration: 00:00:07.07, start: 0.000000, bitrate: 8333 kb/s\n  Stream #0:0[0x1](und): Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s, 30 fps, 30 tbr, 600 tbn (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Video\n      vendor_id       : [0][0][0][0]\n      encoder         : H.264\n  Stream #0:1[0x2](und): Audio: aac (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 2 kb/s (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Audio\n      vendor_id       : [0][0][0][0]\nStream mapping:\n  Stream #0:0 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d49f9bef00] stream 0, offset 0x1e1636: partial file\n[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d49f9bec40] Error during demuxing: Invalid data found when processing input\n[vf#0:0 @ 0x55d49f9f7840] Cannot determine format of input 0:0 after EOF\n[vf#0:0 @ 0x55d49f9f7840] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[vf#0:0 @ 0x55d49f9f7840] Terminating thread with return code -1094995529 (Invalid data found when processing input)\n[vost#0:0/png @ 0x55d49fcaa4c0] [enc:png @ 0x55d49fceeec0] Could not open encoder before EOF\n[vost#0:0/png @ 0x55d49fcaa4c0] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/png @ 0x55d49fcaa4c0] Terminating thread with return code -22 (Invalid argument)\n[out#0/image2pipe @ 0x55d49fcd6800] Nothing was written into output file, because at least one of its streams received no packets.\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.00    \nConversion failed!"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "http://192.151.150.154/live/gxgj.m3u8": {
+    "phash": [
+      "d55a2d252f252b2d",
+      "d5d42d252d252d67",
+      "a9e997b5d492b086",
+      "8d72d58ccc0e233f",
+      "fad6d52885a78287",
+      "865baaa496aa939b"
+    ],
+    "ahash": [
+      "84fcfcfcfcfeeeae",
+      "fefefefefefe8682",
+      "9f81f1f91903073f",
+      "13e000311b3b3b1a",
+      "ffc18581818181fe",
+      "3130343436373737"
+    ],
+    "dhash": [
+      "0418586c745c5c4c",
+      "b45c5c7c541e0e2e",
+      "2b13936373b76f75",
+      "268d4be3b6f676f6",
+      "b22b292d292b2be0",
+      "e9e9e9e8ececeded"
+    ],
+    "whash": [
+      "00fcfcfcfcac8602",
+      "00fefebefe060602",
+      "9f81e1f1190307bf",
+      "13e081711b3bbb7a",
+      "ffc1a5a1818181ff",
+      "353038343637373f"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 17.41837767300001,
+      "avg_fetch_time": 2.9030629455000017,
+      "success_count": 6
+    }
+  },
+  "http://204.12.221.218:8181/3m1080p/cctv11.m3u8": {
+    "phash": [
+      "838c3ef5c10f1f83",
+      "9ff94097446a7e44",
+      "93b1644e6e4c7c5c",
+      "826659bb6d9a2e15",
+      "826659bb6d9a2e15",
+      "826659bb6d9a2e15"
+    ],
+    "ahash": [
+      "1f1f1f3f2f0f0f0f",
+      "fe9f89811f8f1e00",
+      "006f0f0f0f0f1c00",
+      "00f07077371f1f00",
+      "00f07077371f1f00",
+      "00f07077371f1f00"
+    ],
+    "dhash": [
+      "f4f4ebfbdadbcada",
+      "b87a13573a78f8f0",
+      "98d898383939b131",
+      "a2cbe5efeea9b8b0",
+      "a2cbe5efeea9b8b0",
+      "a2cbe5efeea9b8b0"
+    ],
+    "whash": [
+      "1f1f1f190f0f0707",
+      "de9f8b811f8f1e00",
+      "00efcf8f1f1f5c00",
+      "00f0717f7f1f1f00",
+      "00f0717f7f1f1f00",
+      "00f0717f7f1f1f00"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 17.743487082000115,
+      "avg_fetch_time": 2.957247847000019,
+      "success_count": 6
+    }
+  },
+  "http://198.204.228.26/live/cetv3.m3u8": {
+    "phash": [
+      "83133fbe0c6c8ee2",
+      "fa788586952985ee",
+      "c0cd32f73d629d22",
+      "c1e512f23d42bf0b",
+      "8b2bd05bc3c2e23b",
+      "fad6d52885a78287"
+    ],
+    "ahash": [
+      "042c6e6a7e7ffd3d",
+      "ff818181818181ff",
+      "0e7efafafaf84007",
+      "0e7efafbfaf80001",
+      "7c01013d01b9ffff",
+      "ffc18581818181fe"
+    ],
+    "dhash": [
+      "d8d8c8ceccadd555",
+      "9f33333b35252333",
+      "5ccae2a252908dbf",
+      "5ccae2a2528081fb",
+      "c9f36fe17b61d094",
+      "b22b292d292b2be0"
+    ],
+    "whash": [
+      "042c6e687e7f5519",
+      "ff8181898199c1ff",
+      "067a7afbf8f84003",
+      "067efafbf8f80001",
+      "7c0101390139ffff",
+      "ffc1a5a1818181ff"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.47546671200007,
+      "avg_fetch_time": 3.2459111186666783,
+      "success_count": 6
+    }
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub": {
+    "phash": [
+      "be3c61d185c385cb",
+      "ec951a19d72c96e4",
+      "c96596b35a56b548",
+      "fad6d52885a78287",
+      "d8ccb517523d6358",
+      "865baaa496aa939b"
+    ],
+    "ahash": [
+      "c781878f9f9f99fb",
+      "fcf0f0f0f01010f0",
+      "faf350f0f8ff7830",
+      "ffc18581818181fe",
+      "7fff5058f83c1f6c",
+      "3130343436373737"
+    ],
+    "dhash": [
+      "0f373b3d393d3132",
+      "c8c3e6e6e223a381",
+      "969296b393d2f465",
+      "b22b292d292b2be0",
+      "96b4b5b1a9e83edc",
+      "e9e9e9e8ececeded"
+    ],
+    "whash": [
+      "c781818f8f8f9993",
+      "fef0f0f0f050d0f0",
+      "faf050d0d0ff7830",
+      "ffc1a5a1818181ff",
+      "5e7f5958d814166c",
+      "353038343637373f"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.648612817999947,
+      "avg_fetch_time": 3.2747688029999913,
+      "success_count": 6
+    }
+  },
+  "http://198.204.228.26/live/hljwshd.m3u8": {
+    "phash": [
+      "d7bcc446b149b5a2",
+      "fa788586952985ee",
+      "fa788586952985ee",
+      "fa788586952985ee",
+      "fad6d52885a78287",
+      "d8ccb517523d6358"
+    ],
+    "ahash": [
+      "fefcfcf8e0f0f0fe",
+      "ff818181818181ff",
+      "ff818181818181ff",
+      "ff818181818181ff",
+      "ffc18581818181fe",
+      "7fff5058f83c1f6c"
+    ],
+    "dhash": [
+      "68684c50444061c4",
+      "9f33333b35252333",
+      "1f33333b35252333",
+      "9f33333b35252333",
+      "b22b292d292b2be0",
+      "96b4b5b1a9e83edc"
+    ],
+    "whash": [
+      "feb4b4a8a0e0f07c",
+      "ff8181898199c1ff",
+      "ff8181898199c1ff",
+      "ff8181898199c1ff",
+      "ffc1a5a1818181ff",
+      "5e7f5958d814166c"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 21.930721305999896,
+      "avg_fetch_time": 3.6551202176666493,
+      "success_count": 6
+    }
+  },
+  "https://live.264788.xyz/channel/fujianlvyou?streamid=221239fcf3c7edb274f2f0760fe47f96&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fe6b5048f00] Unknown cover type: 0x1.\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fe6b5048f00] stream 1, offset 0x24: partial file\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fe6b5048f00] Could not find codec parameters for stream 0 (Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s): unspecified pixel format\nConsider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options\nInput #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://live.264788.xyz/channel/fujianlvyou?streamid=221239fcf3c7edb274f2f0760fe47f96&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk':\n  Metadata:\n    major_brand     : qt  \n    minor_version   : 0\n    compatible_brands: qt  \n    creation_time   : 2026-07-24T16:17:24.000000Z\n  Duration: 00:00:07.07, start: 0.000000, bitrate: 8333 kb/s\n  Stream #0:0[0x1](und): Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s, 30 fps, 30 tbr, 600 tbn (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Video\n      vendor_id       : [0][0][0][0]\n      encoder         : H.264\n  Stream #0:1[0x2](und): Audio: aac (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 2 kb/s (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Audio\n      vendor_id       : [0][0][0][0]\nStream mapping:\n  Stream #0:0 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fe6b5048f00] stream 0, offset 0x1e1636: partial file\n[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fe6b5048c40] Error during demuxing: Invalid data found when processing input\n[vf#0:0 @ 0x5fe6b53b1080] Cannot determine format of input 0:0 after EOF\n[vf#0:0 @ 0x5fe6b53b1080] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[vf#0:0 @ 0x5fe6b53b1080] Terminating thread with return code -1094995529 (Invalid data found when processing input)\n[vost#0:0/png @ 0x5fe6b5334580] [enc:png @ 0x5fe6b50e4b40] Could not open encoder before EOF\n[vost#0:0/png @ 0x5fe6b5334580] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/png @ 0x5fe6b5334580] Terminating thread with return code -22 (Invalid argument)\n[out#0/image2pipe @ 0x5fe6b50ec940] Nothing was written into output file, because at least one of its streams received no packets.\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.00    \nConversion failed!"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd": {
+    "phash": [
+      "f4b4a14ac8e534af",
+      "8b2bd05bc3c2e23b",
+      "fa788586952985ee",
+      "fad6d52885a78287",
+      "fad6d52885a78287",
+      "ccd311bc13f2cac9"
+    ],
+    "ahash": [
+      "f70706f6f800f0f2",
+      "7c01013d01b9ffff",
+      "ff818181818181ff",
+      "ffc18581818181fe",
+      "ffc18581818181fe",
+      "fc90f9f193d19200"
+    ],
+    "dhash": [
+      "869e26a42128c296",
+      "c9f36fe17b61d094",
+      "1f33333b35252333",
+      "b22b292d292b2be0",
+      "b22b292d292b2be0",
+      "b836e365373536f0"
+    ],
+    "whash": [
+      "ff0707f6b800f0f0",
+      "7c0101390139ffff",
+      "ff8181898199c1ff",
+      "ffc1a5a1818181ff",
+      "ffc1a5a1818181ff",
+      "fc90f9f19bd19210"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 26.338370608000105,
+      "avg_fetch_time": 4.389728434666684,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd": {
+    "phash": [
+      "be3c61d185c385cb",
+      "fa788586952985ee",
+      "96d4cf2d33c2e521",
+      "c79ac738c33cc334",
+      "a28bdc385b2f728c",
+      "a28bdc385b2f728c"
+    ],
+    "ahash": [
+      "c781878f9f9f99fb",
+      "ff818181818181ff",
+      "3e9ef6c40713147c",
+      "7c0000000000007e",
+      "7f7f676747470326",
+      "7f7f676747470326"
+    ],
+    "dhash": [
+      "0f373b3d393d3132",
+      "9f33333b35252333",
+      "ec2c848c3e7724e8",
+      "c8e8a482808accc8",
+      "ccccccccdc8fc7cc",
+      "ccccccccdc8fc7cc"
+    ],
+    "whash": [
+      "c781818f8f8f9993",
+      "ff8181898199c1ff",
+      "7e96f6c40717146c",
+      "7e187e7e7e00007e",
+      "3f7f676747470100",
+      "3f7f676747470100"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 29.297559737999904,
+      "avg_fetch_time": 4.882926622999984,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj": {
+    "phash": [
+      "fa788586952985ee",
+      "fa788586952985ee",
+      "c0174b0fd26f862f",
+      "fad6d52885a78287",
+      "c79ac738c33cc334",
+      "95ed6dd986ccc430"
+    ],
+    "ahash": [
+      "ff818181818181ff",
+      "ff818181818181ff",
+      "247e767e7e7e30fc",
+      "ffc18581818181fe",
+      "7c0000000000007e",
+      "7a02f23a06fe0e06"
+    ],
+    "dhash": [
+      "9f33333b35252333",
+      "9f33333b35252333",
+      "c8d0c6c4b2e2e1c8",
+      "b22b292d292b2be0",
+      "c8e8a482808accc8",
+      "f65686e69ec29ace"
+    ],
+    "whash": [
+      "ff8181898199c1ff",
+      "ff8181898199c1ff",
+      "2048727e7e7e307c",
+      "ffc1a5a1818181ff",
+      "7e187e7e7e00007e",
+      "fa02f23e0efe0e06"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 24.017721364000067,
+      "avg_fetch_time": 4.002953560666678,
+      "success_count": 6
+    }
+  },
+  "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63b4d6058f00] Unknown cover type: 0x1.\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63b4d6058f00] stream 1, offset 0x24: partial file\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63b4d6058f00] Could not find codec parameters for stream 0 (Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s): unspecified pixel format\nConsider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options\nInput #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk':\n  Metadata:\n    major_brand     : qt  \n    minor_version   : 0\n    compatible_brands: qt  \n    creation_time   : 2026-07-24T16:17:24.000000Z\n  Duration: 00:00:07.07, start: 0.000000, bitrate: 8333 kb/s\n  Stream #0:0[0x1](und): Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s, 30 fps, 30 tbr, 600 tbn (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Video\n      vendor_id       : [0][0][0][0]\n      encoder         : H.264\n  Stream #0:1[0x2](und): Audio: aac (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 2 kb/s (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Audio\n      vendor_id       : [0][0][0][0]\nStream mapping:\n  Stream #0:0 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63b4d6058f00] stream 0, offset 0x1e1636: partial file\n[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x63b4d6058c40] Error during demuxing: Invalid data found when processing input\n[vf#0:0 @ 0x63b4d607d500] Cannot determine format of input 0:0 after EOF\n[vf#0:0 @ 0x63b4d607d500] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[vf#0:0 @ 0x63b4d607d500] Terminating thread with return code -1094995529 (Invalid data found when processing input)\n[vost#0:0/png @ 0x63b4d6344580] [enc:png @ 0x63b4d60f4b40] Could not open encoder before EOF\n[vost#0:0/png @ 0x63b4d6344580] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/png @ 0x63b4d6344580] Terminating thread with return code -22 (Invalid argument)\n[out#0/image2pipe @ 0x63b4d60fc940] Nothing was written into output file, because at least one of its streams received no packets.\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.01    \nConversion failed!"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "http://stream10.jlntv.cn/jiangyuantv/sd/live.m3u8": {
+    "phash": [
+      "946bcaf897e00769",
+      "f0b778380ff807e0",
+      "d0b7063d3df8038b",
+      "f097263c3df80f03",
+      "cc2c78b327f11743",
+      "d81ff17889712327"
+    ],
+    "ahash": [
+      "868d1306060edf36",
+      "80ec64746048c848",
+      "80e4f4cac0c4d410",
+      "c0e4fcdac0c4c000",
+      "01d110b232f4fc38",
+      "181c18181818f878"
+    ],
+    "dhash": [
+      "2c3b763674b4b5ac",
+      "2b88cca9c9999391",
+      "2c4c8cb212aca9a1",
+      "0c4cacb212acad8c",
+      "b3b7a6266424a1e2",
+      "3031f0b0b1b1b0d2"
+    ],
+    "whash": [
+      "968d1307070fdf36",
+      "80ee7e5c7878d948",
+      "80e4eedec2fcfc00",
+      "80e4fedec2fee040",
+      "01d150b2b6fcfc78",
+      "1c9c1c1c1c5cfe7a"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 33.862723973000016,
+      "avg_fetch_time": 5.643787328833336,
+      "success_count": 6
+    }
+  },
+  "http://198.204.240.250:82/live/cctv6.m3u8": {
+    "phash": [
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687",
+      "bf30c03b49ce3687"
+    ],
+    "ahash": [
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff",
+      "070f070f0f0fbfff"
+    ],
+    "dhash": [
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0",
+      "3e3e2f3b583878e0"
+    ],
+    "whash": [
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f",
+      "0007070f0f0fbf7f"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 12.464734578000048,
+      "avg_fetch_time": 2.077455763000008,
+      "success_count": 6
+    }
+  },
+  "http://204.12.221.218:8181/3m1080p/hews.m3u8": {
+    "phash": [
+      "931c6ce355ab1cc6",
+      "931c6ce355ab1cc6",
+      "9d7679a845a970c6",
+      "9e7679ab658a3448",
+      "9e7679ab658a3448",
+      "9c767c8255a864dd"
+    ],
+    "ahash": [
+      "060e0e2e6e676320",
+      "060e0e2e6e676320",
+      "84848412365f1b1b",
+      "848494101a1f3f1b",
+      "848494101a1f3f1b",
+      "848480011e7f1f0b"
+    ],
+    "dhash": [
+      "141cf8d8c8cbcbc8",
+      "141cf8d8c8cbcbc8",
+      "1c2c2c26e4bb3372",
+      "1c2c2c2472797b72",
+      "1c2c2c2472797b72",
+      "1c34243278db3352"
+    ],
+    "whash": [
+      "060e0e2e6e67e727",
+      "060e0e2e6e67e727",
+      "848494167e5f3f1b",
+      "848494173e3f3f1b",
+      "848494173e3f3f1b",
+      "8484949f1e7f1f0b"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.00617625199982,
+      "avg_fetch_time": 3.1676960419999696,
+      "success_count": 6
+    }
+  },
+  "http://live1.gatv.com.cn:85/live/XWZH.m3u8": {
+    "phash": [
+      "87cbdb6430ce43a9",
+      "a8e9c133479e7c1c",
+      "eccd59232dd21279",
+      "eccd5b232dd21269",
+      "eccd5b232dd21269",
+      "f0cb1cb2478e31d3"
+    ],
+    "ahash": [
+      "ffffbf1703001000",
+      "f9f9db9101030f30",
+      "f9f9f8f7a381c001",
+      "f9f9f8f7a3c1c001",
+      "f9f9f8f7a3c1c001",
+      "ffefefebc4c34302"
+    ],
+    "dhash": [
+      "e46c696cb666267e",
+      "c3a3b327773f68e3",
+      "23232626270dab33",
+      "3323232627a78133",
+      "3323232627a78133",
+      "a89a9a8b9c9f8e8e"
+    ],
+    "whash": [
+      "ffffbf1f13001000",
+      "f9f9dbb301030f30",
+      "f9f9f0f7e381c000",
+      "f9f9f8f7e301c000",
+      "f9f9f8f7e301c000",
+      "feefebe3c0c30200"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 38.321986725999864,
+      "avg_fetch_time": 6.386997787666644,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws": {
+    "phash": [
+      "e0a9174c261f3773",
+      "eee0741b92bd190b",
+      "d2668c69d6f71829",
+      "dd7ef28785a0d2a0",
+      "dd7ef28785a0d2a0",
+      "a58ae8d3db773808"
+    ],
+    "ahash": [
+      "00e9ede9e170fcf4",
+      "f7f3fbf725008080",
+      "606004fcec08fcfe",
+      "fc98c8181b18597c",
+      "fc98c8181b18597c",
+      "ff6702a7ff6202ff"
+    ],
+    "dhash": [
+      "90939b93838398ec",
+      "45e7c6e549797634",
+      "80a5cc486998a8b0",
+      "283110b272f2b3f0",
+      "283110b272f2b3f0",
+      "2b8da44dd9de4eb2"
+    ],
+    "whash": [
+      "00f9e9e9e160dcf4",
+      "fff3f3f725008080",
+      "706006fcec08fcfe",
+      "fe98d8181b185b7c",
+      "fe98d8181b185b7c",
+      "63670007ff6a00ff"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 24.82367545400018,
+      "avg_fetch_time": 4.1372792423333635,
+      "success_count": 6
+    }
+  },
+  "http://198.204.228.26/live/cctv9hd.m3u8": {
+    "phash": [
+      "d8ccb517523d6358",
+      "ccd311bc13f2cac9",
+      "a28fdc385b2f648c",
+      "eee0741b92bd190b",
+      "936ec5e23ac1346d",
+      "8197560fd27865dc"
+    ],
+    "ahash": [
+      "7fff5058f83c1f6c",
+      "fc90f9f193d19200",
+      "7f7f676747470706",
+      "f7f3fbf725008080",
+      "703c000d0d6f7f1e",
+      "3e3f2b6f3f311810"
+    ],
+    "dhash": [
+      "96b4b5b1a9e83edc",
+      "b836e365373536f0",
+      "cccccccccc8dcdcc",
+      "45e7c6e549797634",
+      "e8e8e9d999ddd8d8",
+      "f8dcd6dbf3d3b3e1"
+    ],
+    "whash": [
+      "5e7f5958d814166c",
+      "fc90f9f19bd19210",
+      "6f7f676747470100",
+      "fff3f3f725008080",
+      "703c000f0d6f7f3e",
+      "3e3f2f6f3f211800"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 23.6814146989999,
+      "avg_fetch_time": 3.946902449833317,
+      "success_count": 6
+    }
+  },
+  "http://live.schstv.com:90/live/xwzh.m3u8": {
+    "phash": [
+      "805ed987f690f0e3",
+      "f3c1c7387cc626c2",
+      "f3c1c73e70c66c84",
+      "daabd5dc34d0c00f",
+      "daabd5dc34d0c00f",
+      "daabd5dc34d0c00f"
+    ],
+    "ahash": [
+      "f6184c0627277f5f",
+      "f4ece0c0c080a080",
+      "f4ecf8e4c0808080",
+      "99999d9d1c3c3c3c",
+      "99999d9d1c3c3c3c",
+      "99999d9d1c3c3c3c"
+    ],
+    "dhash": [
+      "647191acc6d6deb6",
+      "e8d8c8981a2a0d48",
+      "c8cac0981b2a4d44",
+      "3b3b29a96921ecf4",
+      "3b3b29a96921ecf4",
+      "3b3b29a96921ecf4"
+    ],
+    "whash": [
+      "f018440667277f5f",
+      "fefcfcecc880e080",
+      "feeffcecc080e080",
+      "99999d1d1c3c3c3c",
+      "99999d1d1c3c3c3c",
+      "99999d1d1c3c3c3c"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 22.11439419399983,
+      "avg_fetch_time": 3.685732365666638,
+      "success_count": 6
+    }
+  },
+  "http://204.12.221.218:8181/3m1080p/cctv12.m3u8": {
+    "phash": [
+      "f54936a74ed29684",
+      "935a6d7d3c154316",
+      "97726c6d380d4f13",
+      "939c3c65e3d83c0b",
+      "939c3c65e3d83c0b",
+      "939c3c65e3d83c0b"
+    ],
+    "ahash": [
+      "a0c0f8f8fbefc6c4",
+      "002d3d3f2f2b2f2f",
+      "80243d3f0f2b2f0f",
+      "041c1d7d6d01040d",
+      "041c1d7d6d01040d",
+      "041c1d7d6d01040d"
+    ],
+    "dhash": [
+      "08121221620c1c8c",
+      "33c9494c5c5a5a5a",
+      "374d496948567a6a",
+      "352878cbcb4b69e9",
+      "352878cbcb4b69e9",
+      "352878cbcb4b69e9"
+    ],
+    "whash": [
+      "a080e8f8fbeee6c0",
+      "00243d3f2f2b2f2f",
+      "00243d3f2f2b2f2f",
+      "061e1fff6b2b040d",
+      "061e1fff6b2b040d",
+      "061e1fff6b2b040d"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 13.672626677000153,
+      "avg_fetch_time": 2.278771112833359,
+      "success_count": 6
+    }
+  },
+  "https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e5cbd51ef00] Unknown cover type: 0x1.\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e5cbd51ef00] stream 1, offset 0x24: partial file\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e5cbd51ef00] Could not find codec parameters for stream 0 (Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s): unspecified pixel format\nConsider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options\nInput #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk':\n  Metadata:\n    major_brand     : qt  \n    minor_version   : 0\n    compatible_brands: qt  \n    creation_time   : 2026-07-24T16:17:24.000000Z\n  Duration: 00:00:07.07, start: 0.000000, bitrate: 8333 kb/s\n  Stream #0:0[0x1](und): Video: h264 (avc1 / 0x31637661), none(bt709), 1920x1080, 8324 kb/s, 30 fps, 30 tbr, 600 tbn (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Video\n      vendor_id       : [0][0][0][0]\n      encoder         : H.264\n  Stream #0:1[0x2](und): Audio: aac (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 2 kb/s (default)\n    Metadata:\n      creation_time   : 2026-07-24T16:17:24.000000Z\n      handler_name    : Core Media Audio\n      vendor_id       : [0][0][0][0]\nStream mapping:\n  Stream #0:0 -> #0:0 (h264 (native) -> png (native))\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e5cbd51ef00] stream 0, offset 0x1e1636: partial file\n[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e5cbd51ec40] Error during demuxing: Invalid data found when processing input\nPress [q] to stop, [?] for help\n[vf#0:0 @ 0x5e5cbd887080] Cannot determine format of input 0:0 after EOF\n[vf#0:0 @ 0x5e5cbd887080] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[vf#0:0 @ 0x5e5cbd887080] Terminating thread with return code -1094995529 (Invalid data found when processing input)\n[vost#0:0/png @ 0x5e5cbd80a580] [enc:png @ 0x5e5cbd5bab40] Could not open encoder before EOF\n[vost#0:0/png @ 0x5e5cbd80a580] Task finished with error code: -22 (Invalid argument)\n[vost#0:0/png @ 0x5e5cbd80a580] Terminating thread with return code -22 (Invalid argument)\n[out#0/image2pipe @ 0x5e5cbd5c2940] Nothing was written into output file, because at least one of its streams received no packets.\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.01    \nConversion failed!"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "http://204.12.221.218:8181/3m1080p/cctv10.m3u8": {
+    "phash": [
+      "f0e9376493f2071c",
+      "a5355a93b292bb13",
+      "c9e1c6661b6c70b9",
+      "b5b47a923c52931b",
+      "b5b47a923c52931b",
+      "b5b47a923c52931b"
+    ],
+    "ahash": [
+      "c0c0c0c8c8c4c48c",
+      "c7430307070f0f01",
+      "f0fbdb198d603018",
+      "c78787878f0f0101",
+      "c78787878f0f0101",
+      "c78787878f0f0101"
+    ],
+    "dhash": [
+      "96929298989c1c1c",
+      "8e968616969bfbb3",
+      "c082b2b33bc4e2f1",
+      "0e165e16365b3333",
+      "0e165e16365b3333",
+      "0e165e16365b3333"
+    ],
+    "whash": [
+      "c0d0d8fcd8d4ce8e",
+      "c7c347070f1f1f11",
+      "f0fbdb1b8d60301c",
+      "c78787879f1f1181",
+      "c78787879f1f1181",
+      "c78787879f1f1181"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 12.37455311999986,
+      "avg_fetch_time": 2.0624255199999766,
+      "success_count": 6
+    }
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub": {
+    "phash": [
+      "ccd311bc13f2cac9",
+      "dd7ef28785a0d2a0",
+      "b58ac8e1ec77984c",
+      "86af911b1afa646c",
+      "8197560fd27865dc",
+      "d6ffe98794688111"
+    ],
+    "ahash": [
+      "fc90f9f193d19200",
+      "fc98c8181b18597c",
+      "ff6706a7e36602ff",
+      "ff7f73bf00000c1c",
+      "3e3f2b6f3f311810",
+      "fec1c0a63e34107e"
+    ],
+    "dhash": [
+      "b836e365373536f0",
+      "283110b272f2b3f0",
+      "1b8cad4d96de4eb2",
+      "b1c6c76d634c18b0",
+      "f8dcd6dbf3d3b3e1",
+      "28232f2c6c6ca396"
+    ],
+    "whash": [
+      "fc90f9f19bd19210",
+      "fe98d8181b185b7c",
+      "ef670407c36a00ff",
+      "ff7ff3bf80000c04",
+      "3e3f2f6f3f211800",
+      "fec1c0a62e34507f"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 24.051046976000066,
+      "avg_fetch_time": 4.008507829333344,
+      "success_count": 6
+    }
+  },
+  "http://120.76.248.139/live/bfgd/4200000099.m3u8": {
+    "phash": [
+      "97f58d43906e9589",
+      "f08b95624a95bc6d",
+      "d9fcc40a5bb6846a",
+      "80947e78a163f54f",
+      "a00a8f75cb3cde43",
+      "a00a8f75cb3cde43"
+    ],
+    "ahash": [
+      "bebe9e456c2c301c",
+      "ffefcfc0c0c3c2c0",
+      "d0d8f2e8f8387078",
+      "0f1f3f6f6f010080",
+      "7f331cc0e040c6ff",
+      "7f331cc0e040c6ff"
+    ],
+    "dhash": [
+      "5a683c8dd9c86330",
+      "8c8e1695858d8e96",
+      "2010040851e0c1c3",
+      "bcfceececf9f3963",
+      "f7e3b514859496cd",
+      "f7e3b514859496cd"
+    ],
+    "whash": [
+      "bebe9ec54c2c301c",
+      "ffefc7c0c0c1c2c0",
+      "f0f8f0f8f8307078",
+      "0f1f3f7f6f030081",
+      "773316c0e040c7ff",
+      "773316c0e040c7ff"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 33.787335547,
+      "avg_fetch_time": 5.631222591166666,
+      "success_count": 6
+    }
+  },
+  "http://120.76.248.139/live/bfgd/4200000083.m3u8": {
+    "phash": [
+      "d972260c00739ffe",
+      "d972260c08339ffe",
+      "d972260c00739ffe",
+      "e9ec8c96929b9398",
+      "b3d48c271cdc7391",
+      "98c7c4b8b7760b49"
+    ],
+    "ahash": [
+      "00e4fc4c1818d8bc",
+      "00e4fc4c1818d8bc",
+      "00e4fc4c1818d8fe",
+      "fff3d9c8460c0a08",
+      "3fffefce06070901",
+      "ffff008601000000"
+    ],
+    "dhash": [
+      "999c18d0b2703028",
+      "999c18d0b2703032",
+      "999c18d0b2703028",
+      "660693929c585a7a",
+      "6452d8985a5b5bb3",
+      "d4f6560c1bb9a1a4"
+    ],
+    "whash": [
+      "40ecfc781838f8be",
+      "40ecfc785818f8be",
+      "40ecfc781818f8fe",
+      "fff3f1c8460e0e08",
+      "3fffeece06030901",
+      "ffff2be609015810"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 46.269848370000204,
+      "avg_fetch_time": 7.711641395000034,
+      "success_count": 6
+    }
+  },
+  "http://204.12.221.218:8181/3m1080p/cctv1.m3u8": {
+    "phash": [
+      "805edd87a690f8e3",
+      "805edd87a690f8e3",
+      "805edd87a690f8e3",
+      "805edd87a690f8e3",
+      "a7d918646a6553da",
+      "eae09d08b393d4b6"
+    ],
+    "ahash": [
+      "f6184c06272f7fdf",
+      "f6184c06272f7fdf",
+      "f6184c06272f7fdf",
+      "f6184c06272f7fdf",
+      "007fefe3e7232604",
+      "fbf1f120a0113bff"
+    ],
+    "dhash": [
+      "647199acc6dcde36",
+      "647199acc6dcde36",
+      "647199acc6dcde36",
+      "647199acc6dcde36",
+      "f0d8cc4e4dcee6ec",
+      "73e3e7494d635346"
+    ],
+    "whash": [
+      "f0184406272f5fdf",
+      "f0184406272f5fdf",
+      "f0184406272f5fdf",
+      "f0184406272f5fdf",
+      "107eefe3e7232604",
+      "fbf1f020a01039ff"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 9.873073711000075,
+      "avg_fetch_time": 1.645512285166679,
+      "success_count": 6
+    }
+  },
+  "http://t.061899.xyz/tl/tl.php?id=qcxj": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0 @ 0x620b9eef2c40] Error opening input: Invalid data found when processing input\nError opening input file http://t.061899.xyz/tl/tl.php?id=qcxj.\nError opening input files: Invalid data found when processing input"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "http://69.30.245.50/live/cctv10.m3u8": {
+    "phash": [
+      "b5b47a923c52931b",
+      "a5355a93b292bb13",
+      "c9e1c6661b6c70b9",
+      "c281f5c63d49de32",
+      "c281f5c63d49de32",
+      "c281f5c63d49de32"
+    ],
+    "ahash": [
+      "c78787878f0f0101",
+      "c7430307070f0f01",
+      "f0fbdb198d603018",
+      "7f7e7c0837f46000",
+      "7f7e7c0837f46000",
+      "7f7e7c0837f46000"
+    ],
+    "dhash": [
+      "0e165e16365b3333",
+      "8e968616969bfbb3",
+      "c082b2b33bc4e2f1",
+      "c0f8d89bede5c11d",
+      "c0f8d89bede5c11d",
+      "c0f8d89bede5c11d"
+    ],
+    "whash": [
+      "c78787879f1f1181",
+      "c7c347070f1f1f11",
+      "f0fbdb1b8d60301c",
+      "ff7e7c0837f46000",
+      "ff7e7c0837f46000",
+      "ff7e7c0837f46000"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 8.964058614999999,
+      "avg_fetch_time": 1.4940097691666665,
+      "success_count": 6
+    }
+  },
+  "http://120.76.248.139/live/bfgd/4200000108.m3u8": {
+    "phash": [
+      "d2182de351ae4c77",
+      "a91c3ec05dcec7c1",
+      "a5673289d5aa9497",
+      "c2469bad54af4659",
+      "94947a6a758bc94d",
+      "f65281ed47ab381c"
+    ],
+    "ahash": [
+      "5c4c1c1c6c713370",
+      "d383939361616143",
+      "676267725a1b1b0f",
+      "f0f4f0f0c0f10d0c",
+      "475f1e1f03030100",
+      "f0e4c4e0e0c1e1a0"
+    ],
+    "dhash": [
+      "b8b8a8a8dcc7e7e4",
+      "23232bab83cbcb9b",
+      "cececed6d2b3333e",
+      "c9c9a9848cab5b99",
+      "beb6b6aea6b33beb",
+      "c4cdad6d2c2b4f65"
+    ],
+    "whash": [
+      "7c5c5c5c6c717170",
+      "d383b393637161c3",
+      "666267725a1b1b0f",
+      "f0f4f0f0e0f12d0d",
+      "5f5f5f3f13030901",
+      "f0f4c4e4e0e1f1f0"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 34.13072407499999,
+      "avg_fetch_time": 5.6884540124999985,
+      "success_count": 6
+    }
+  },
+  "http://stream5.jlntv.cn/dl/sd/live.m3u8": {
+    "phash": [
+      "de0e007f26777609",
+      "d59f09f8f09e2624",
+      "84874be0eafe464e",
+      "84874be07b7a4f0e",
+      "d99070ff1db0cf40",
+      "f5ef2a9c09945d50"
+    ],
+    "ahash": [
+      "90989cdcdcd8d898",
+      "fe3e3efce4400040",
+      "7f3f3f1f5f420000",
+      "7f3f3f0f5f420000",
+      "fe7e7e3f18980000",
+      "f8e0f0fafac24200"
+    ],
+    "dhash": [
+      "2331313430303131",
+      "30f060688ca5ad8a",
+      "c6d66eae92b2a2a2",
+      "c4ce6ebebeb2a4a2",
+      "b898e8f87a7332d2",
+      "3303061696868e86"
+    ],
+    "whash": [
+      "9098dcdcdcdcd898",
+      "fe7e3efce6404040",
+      "7f3f3f1f5f420000",
+      "7f3f3f1f5f420000",
+      "fefe7e3f38980000",
+      "f8f0f0fafae2c200"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 27.147307657000283,
+      "avg_fetch_time": 4.524551276166714,
+      "success_count": 6
+    }
+  },
+  "http://play.jinnantv.top/live/JNTV1.m3u8": {
+    "phash": [
+      "e593334c31ca7798",
+      "fba154a0ece8d0d9",
+      "d64a253025df973a",
+      "c6b0616c675363e6",
+      "c6b0616c675363e6",
+      "c6b0616c675363e6"
+    ],
+    "ahash": [
+      "eff7f7f3d3c2c0c3",
+      "c00cceedcdcdc0c8",
+      "003cbcbc2484a4a6",
+      "61ff7f3eb33070e0",
+      "61ff7f3eb33070e0",
+      "61ff7f3eb33070e0"
+    ],
+    "dhash": [
+      "cacc4cc796969612",
+      "9359981959991911",
+      "4d696969696c6c44",
+      "d575ec686761e1c1",
+      "d575ec686761e1c1",
+      "d575ec686761e1c1"
+    ],
+    "whash": [
+      "e7f7f7e1c1c0c080",
+      "c084cefdcdcdc8c4",
+      "243cbcbca4a4e6e6",
+      "60bf7f3eb1307060",
+      "60bf7f3eb1307060",
+      "60bf7f3eb1307060"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 20.86102005099997,
+      "avg_fetch_time": 3.4768366751666613,
+      "success_count": 6
+    }
+  },
+  "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel102221/playlist.m3u8": {
+    "phash": [
+      "cc96696996969669",
+      "cc96696996969669",
+      "cc96696996969669",
+      "cccc4d4dcc96cc4d",
+      "cccc4d4dcc96cc4d",
+      "cccc4d4dcc96cc4d"
+    ],
+    "ahash": [
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0"
+    ],
+    "dhash": [
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000"
+    ],
+    "whash": [
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0",
+      "f0f0f0f0f0f0f0f0"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 13.283105859999864,
+      "avg_fetch_time": 2.213850976666644,
+      "success_count": 6
+    }
+  },
+  "http://120.76.248.139/live/bfgd/4200000102.m3u8": {
+    "phash": [
+      "f1c88e32241b7bec",
+      "e39e9869a794e099",
+      "c3aca4521a4beeb5",
+      "c3aca4531a4aeeb5",
+      "e79e98618726d899",
+      "e79e98618726d899"
+    ],
+    "ahash": [
+      "fcfcec44c0ccecff",
+      "fff6f7e2e0c0c3e3",
+      "fffffb3828e02000",
+      "fffffb3828e02000",
+      "fffef7e2e0e0c3e7",
+      "fffef7e2e0e0c3e7"
+    ],
+    "dhash": [
+      "999098989c989926",
+      "cc8c8c4c4f8f9e8e",
+      "c3a6425958c9cac8",
+      "c3a6424958c9caca",
+      "cc8c8c4c4f8f8e8e",
+      "cc8c8c4c4f8f8e8e"
+    ],
+    "whash": [
+      "fcf8ec40c0c4cce7",
+      "ffe0f4e0e0c0c2e3",
+      "fffffb7028e02000",
+      "fffffb7028e02000",
+      "ffe0f4e0e0c0c2e3",
+      "ffe0f4e0e0c0c2e3"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 32.93675978100009,
+      "avg_fetch_time": 5.489459963500015,
+      "success_count": 6
+    }
+  },
+  "http://107.150.60.122/live/gxgj.m3u8": {
+    "phash": [
+      "e3a45ab30c8f30cf",
+      "e66d9ab296690663",
+      "c96f3e960e4b0d43",
+      "e3a45ab30c8f30cf",
+      "e3a45ab30c8f30cf",
+      "db6a3cb41e4a0d4b"
+    ],
+    "ahash": [
+      "81ffe777efe6a000",
+      "f0e0e0e0e1e5e7fe",
+      "187a78787c7e7e1e",
+      "81ffe777efe6a000",
+      "81ffe777efe6a000",
+      "987878787c7e3f0e"
+    ],
+    "dhash": [
+      "338bccd4de8a6b31",
+      "020247474d0d096d",
+      "63d0d3d3d0d0d0f0",
+      "338bccd4de8a6b31",
+      "338bccd4de8a6b31",
+      "735053d15058d858"
+    ],
+    "whash": [
+      "81c1e777efeea000",
+      "f0e0e0e0e0e1e7fc",
+      "10787878787e7e0e",
+      "81c1e777efeea000",
+      "81c1e777efeea000",
+      "98e878787a3e2e0e"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 10.449257959999954,
+      "avg_fetch_time": 1.7415429933333257,
+      "success_count": 6
+    }
+  },
+  "http://198.204.228.26/live/xmws.m3u8": {
+    "phash": [
+      "d6ffe98794688111",
+      "a7d918646a6553da",
+      "d1d7710e2e343339",
+      "86af911b1afa646c",
+      "d8d17b0e6c765039",
+      "da5a8734f2ad3c12"
+    ],
+    "ahash": [
+      "fec1c0a62e34307e",
+      "007fefe3e7232604",
+      "f0ffff7c18080080",
+      "ff7f73bf00000c1c",
+      "fefffff018180000",
+      "3c388ccccccf3fff"
+    ],
+    "dhash": [
+      "282b2f2c6c6ca3d6",
+      "f0d8cc4e4dcee6ec",
+      "a4d0d8a570f9b38b",
+      "b1c6c76d634c18b0",
+      "a4d9d8a4f0f13933",
+      "45e1199999bada48"
+    ],
+    "whash": [
+      "fec1c0a62e34507f",
+      "107eefe3e7232604",
+      "f4ffff7c1c0800c0",
+      "ff7ff3bf80000c04",
+      "fefffffc18100000",
+      "38308cc8cc4a3fff"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.577438232999953,
+      "avg_fetch_time": 3.262906372166659,
+      "success_count": 6
+    }
+  },
+  "http://173.208.212.130:8181/720p/cctv5.m3u8": {
+    "phash": [
+      "d574774321ab51a5",
+      "d574774763ae102c",
+      "8ce8b50b2096bebd",
+      "b0b87fb0408f5e8d",
+      "b0b87fb0408f5e8d",
+      "c616e13b7923fe04"
+    ],
+    "ahash": [
+      "c08cdefffe7cb9cc",
+      "e0c4defffe7cb9cc",
+      "7bf9bf38081c1e0f",
+      "87878f3f4fcf8786",
+      "87878f3f4fcf8786",
+      "0014343430f1f1fb"
+    ],
+    "dhash": [
+      "4a38b4a3ccc86328",
+      "481cb4a3ccc86388",
+      "f3b3732073717c1e",
+      "3b3b3bdb9a9f1e3c",
+      "3b3b3bdb9a9f1e3c",
+      "b26565e56343c393"
+    ],
+    "whash": [
+      "80849e7f7e7cb884",
+      "a0845e7f7e3cb844",
+      "7bf9bb38181c1e06",
+      "87878f2f4f0f0784",
+      "87878f2f4f0f0784",
+      "0034347570f1f3fb"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 13.636771860999943,
+      "avg_fetch_time": 2.272795310166657,
+      "success_count": 6
+    }
+  },
+  "http://198.204.228.26/live/ahwshd.m3u8": {
+    "phash": [
+      "fb6f86316306cac4",
+      "fb6f86316306cac4",
+      "da5a8784f2ab3a92",
+      "f2b58d2a724295bc",
+      "f2b58d2a724295bc",
+      "d5e5e59c121a1be1"
+    ],
+    "ahash": [
+      "298999c9e9cd3efe",
+      "298999c9e9cd3efe",
+      "3c38cccccccf3fff",
+      "ffffefe4c4000000",
+      "ffffefe4c4000000",
+      "fee2ec1c1c1c1c3c"
+    ],
+    "dhash": [
+      "4b1b231b9b9bf468",
+      "4b1b231b9b9bf468",
+      "65e11999b9baf249",
+      "e4dbd88d1d9d19d5",
+      "e4dbd88d1d9d19d5",
+      "06464a78bc787878"
+    ],
+    "whash": [
+      "29819189e9c93efe",
+      "29819189e9c93efe",
+      "28088cc8dc4b3fff",
+      "ffffefe4c4408000",
+      "ffffefe4c4408000",
+      "fef2ea1c0c0c3c3c"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.215068097000312,
+      "avg_fetch_time": 3.202511349500052,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd": {
+    "phash": [
+      "fb6f86316306cac4",
+      "fafa852195a6c583",
+      "a7d918646a6553da",
+      "866c7971b804cf4f",
+      "fafa852195a6c583",
+      "decd22304bff6083"
+    ],
+    "ahash": [
+      "298999c9e9cd3efe",
+      "ffc98191810181ff",
+      "007fefe3e7232604",
+      "000030367e7e36ff",
+      "ffc98191810181ff",
+      "3c96ba9a128687a5"
+    ],
+    "dhash": [
+      "4b1b231b9b9bf468",
+      "17392931398b2364",
+      "f0d8cc4e4dcee6ec",
+      "b0a864e4ecece4f0",
+      "17392931398b2364",
+      "69242632222c654d"
+    ],
+    "whash": [
+      "29819189e9c93efe",
+      "ffc9c1918101c1ff",
+      "107eefe3e7232604",
+      "00003036fe7e3eff",
+      "ffc9c1918101c1ff",
+      "3c96fa9a1606a7a5"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.3451138019999,
+      "avg_fetch_time": 3.22418563366665,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd": {
+    "phash": [
+      "fafa852195a6c583",
+      "da5a8734f2ad3c12",
+      "f6fbe98796688110",
+      "c590da2df4e4b58c",
+      "e6cc093b4e30979d",
+      "d5e5e59c121a1be1"
+    ],
+    "ahash": [
+      "ffc98191810181ff",
+      "3c388ccccccf3fff",
+      "fec1c0a62e34107f",
+      "fefefee20020e0fe",
+      "3070f6e6e7674620",
+      "fee2ec1c1c1c1c3c"
+    ],
+    "dhash": [
+      "17392931398b2364",
+      "45e1199999bada48",
+      "28232f2c4c6ca396",
+      "1cd0d486e6cecac8",
+      "e0eccc8c2ccc8ccc",
+      "06464a78bc787878"
+    ],
+    "whash": [
+      "ffc9c1918101c1ff",
+      "38308cc8cc4a3fff",
+      "fec1c0a62e34507f",
+      "fefef6e20000e0f8",
+      "3070f6f6e7474624",
+      "fef2ea1c0c0c3c3c"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 16.833818458999872,
+      "avg_fetch_time": 2.805636409833312,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd": {
+    "phash": [
+      "a7d918646a6553da",
+      "da5a8734f2ad3c12",
+      "a5a9dbe694768612",
+      "d5e5e59c121a1be1",
+      "d5e5e59c121a1be1",
+      "a5a9dbe59476a412"
+    ],
+    "ahash": [
+      "007fefe3e7232604",
+      "3c388ccccccf3fff",
+      "fffb03032323207c",
+      "fee2ec1c1c1c1c3c",
+      "fee2ec1c1c1c1c3c",
+      "fff903032323207e"
+    ],
+    "dhash": [
+      "f0d8cc4e4dcee6ec",
+      "45e1199999bada48",
+      "9333e7e6c6e668dc",
+      "06464a78bc787878",
+      "06464a78bc787878",
+      "b33be7e6c6e668dc"
+    ],
+    "whash": [
+      "107eefe3e7232604",
+      "38308cc8cc4a3fff",
+      "fffb03032323207e",
+      "fef2ea1c0c0c3c3c",
+      "fef2ea1c0c0c3c3c",
+      "fffb03032323207e"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 16.814229022000063,
+      "avg_fetch_time": 2.802371503666677,
+      "success_count": 6
+    }
+  },
+  "http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8": {
+    "phash": [
+      "f7f50c0aebad0454",
+      "f7f50c0aebad0454",
+      "f7f50c0aebad0454",
+      "f7f50c0aebad0454",
+      "f7f50c0aebad0454",
+      "f7f50c0aebad0454"
+    ],
+    "ahash": [
+      "000000ffff000000",
+      "000000ffff000000",
+      "000000ffff000000",
+      "000000ffff000000",
+      "000000ffff000000",
+      "000000ffff000000"
+    ],
+    "dhash": [
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000"
+    ],
+    "whash": [
+      "00ffffffff000000",
+      "00ffffffff000000",
+      "00ffffffff000000",
+      "00ffffffff000000",
+      "00ffffffff000000",
+      "00ffffffff000000"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 42.25399215200002,
+      "avg_fetch_time": 7.042332025333337,
+      "success_count": 6
+    }
+  },
+  "http://120.76.248.139/live/bfgd/4200000067.m3u8": {
+    "phash": [
+      "98c0a51b9d6756d5",
+      "92c0a11f956b56f5",
+      "d3c0851fa0ef5e94",
+      "91c0a53bb8ef5694",
+      "90c0a53f966f56d4",
+      "90c0a53f966f56d4"
+    ],
+    "ahash": [
+      "7f7c7c1c1c0c0b7f",
+      "7f7c7c1c1c0c097f",
+      "7f7c7c6ccc0c2b7f",
+      "7f7c7c5c8c0c0b7f",
+      "7f7c7c5c8c0c097f",
+      "7f7c7c5c8c0c097f"
+    ],
+    "dhash": [
+      "d2b8e47039795bf2",
+      "d2a8a4383c785bce",
+      "d2d8d48819595bd3",
+      "d2d8a49819795bf2",
+      "d290b4b83c38dbc3",
+      "d290b4b83c38dbc3"
+    ],
+    "whash": [
+      "7f7c7c1c1c0c093b",
+      "7e7c7c1c1c0c093f",
+      "7e7c7c4c0c0c293f",
+      "7e7c7c5c0c0c093f",
+      "7e7c7c5c0c0c093f",
+      "7e7c7c5c0c0c093f"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 28.26890509000009,
+      "avg_fetch_time": 4.711484181666681,
+      "success_count": 6
+    }
+  },
+  "http://198.204.228.26/live/gxgj.m3u8": {
+    "phash": [
+      "dd7ef38784a0d0a8",
+      "cf6ca6239b32698a",
+      "f4b89fa52a356432",
+      "d5e5e59c121a1be1",
+      "c5b5992fb262263a",
+      "c590da2df4e4b58c"
+    ],
+    "ahash": [
+      "fc88c8181b185b7c",
+      "a1f0102838383ebe",
+      "ffffc0c0c0f0e2f0",
+      "fee2ec1c1c1c1c3c",
+      "ff7e766664203038",
+      "fefefee20020e0fe"
+    ],
+    "dhash": [
+      "283110b272f2b3f0",
+      "4d665252525a6c69",
+      "7eb0988484864c65",
+      "06464a78bc787878",
+      "c2b2ccccccc4e2e0",
+      "1cd0d486e6cecac8"
+    ],
+    "whash": [
+      "fe88d8181b185b7e",
+      "e1f0b028b8383efe",
+      "fffec0c0c0f0e0f0",
+      "fef2ea1c0c0c3c3c",
+      "ff7e6e6664203038",
+      "fefef6e20000e0f8"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 15.650964195000029,
+      "avg_fetch_time": 2.6084940325000048,
+      "success_count": 6
+    }
+  },
+  "http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8": {
+    "phash": [
+      "c9e076198db21b67",
+      "c9e076198db21b67",
+      "c9e076198db21b67",
+      "c9e076198db21b67",
+      "c9e076198db21b67",
+      "c9e076198db21b67"
+    ],
+    "ahash": [
+      "c0c1ffffff080000",
+      "c0c1ffffff080000",
+      "c0c1ffffff080000",
+      "c0c1ffffff080000",
+      "c0c1ffffff080000",
+      "c0c1ffffff080000"
+    ],
+    "dhash": [
+      "a3a343f1725b0f03",
+      "a3a343f1725b0f03",
+      "a3a343f1725b0f03",
+      "a3a343f1725b0f03",
+      "a3a343f1725b0f03",
+      "a3a343f1725b0f03"
+    ],
+    "whash": [
+      "c0f1ffffff080000",
+      "c0f1ffffff080000",
+      "c0f1ffffff080000",
+      "c0f1ffffff080000",
+      "c0f1ffffff080000",
+      "c0f1ffffff080000"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 35.61361867400001,
+      "avg_fetch_time": 5.935603112333335,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd": {
+    "phash": [
+      "e6cc093b4e30979d",
+      "c590da2df4e4b58c",
+      "a5a9dbe694768612",
+      "c5b5992fb262263a",
+      "decd22304bff6083",
+      "d5d8da3be4e4218c"
+    ],
+    "ahash": [
+      "3070f6e6e7674620",
+      "fefefee20020e0fe",
+      "fffb03032323207c",
+      "ff7e766664203038",
+      "3c96ba9a128687a5",
+      "fe7efee20000e0f6"
+    ],
+    "dhash": [
+      "e0eccc8c2ccc8ccc",
+      "1cd0d486e6cecac8",
+      "9333e7e6c6e668dc",
+      "c2b2ccccccc4e2e0",
+      "69242632222c654d",
+      "14d0d486eadac4cc"
+    ],
+    "whash": [
+      "3070f6f6e7474624",
+      "fefef6e20000e0f8",
+      "fffb03032323207e",
+      "ff7e6e6664203038",
+      "3c96fa9a1606a7a5",
+      "fefcfee20000e0e6"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 18.255379348000133,
+      "avg_fetch_time": 3.0425632246666887,
+      "success_count": 6
+    }
+  },
+  "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8": {
+    "phash": [
+      "cbdad070392125f7",
+      "f001aa76c8967ceb",
+      "d3aba49e915126cb",
+      "e2e6bf6a49600b6c",
+      "e2e6bf6a49600b6c",
+      "acfa4f1b5054549d"
+    ],
+    "ahash": [
+      "e8fd3e0003416000",
+      "4361081c7cc2c7df",
+      "fffde0687cfc7870",
+      "f3f3e3e0e0e0c080",
+      "f3f3e3e0e0e0c080",
+      "0181d3470b031313"
+    ],
+    "dhash": [
+      "99f1604b6f8fd3f9",
+      "8fdb93f0900c0c37",
+      "18494188d868c0c0",
+      "0707078583030713",
+      "0707078583030713",
+      "a14b2797932367e2"
+    ],
+    "whash": [
+      "fcfdfe0907c76000",
+      "4361093c7cc4c7df",
+      "fffde06038307870",
+      "f3f3f3e0e0e1c0a0",
+      "f3f3f3e0e0e1c0a0",
+      "61a1d7475f131333"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 20.549600497999904,
+      "avg_fetch_time": 3.4249334163333174,
+      "success_count": 6
+    }
+  },
+  "http://tvfile.mcrm.org.cn/nmip-media/channellive/channel103064/playlist.m3u8": {
+    "phash": [
+      "c58e40736b5c3f49",
+      "abaa371556721a4e",
+      "9e2961f06d567117",
+      "b76948d658967985",
+      "c03f0fc03ec73e46",
+      "e3e51c1a523b217d"
+    ],
+    "ahash": [
+      "00ffffffefef4a00",
+      "07ffc1e1f000e000",
+      "003c3c3c3cfc3c00",
+      "008303efffefff00",
+      "0067e4e4fc7c7800",
+      "00ffe3e1f1e18100"
+    ],
+    "dhash": [
+      "cea676224a8e96d4",
+      "4e0f978f62b20ac0",
+      "31e9796968786870",
+      "272b2b0eccccecf0",
+      "0a8a8c888080c0c0",
+      "78c606cbc3832331"
+    ],
+    "whash": [
+      "007fffffe3e20000",
+      "07fff7e3f008e020",
+      "007f3c3c3cfc3e18",
+      "000303cfffe7ff00",
+      "0067e6f6fc7c7c00",
+      "00fff3f1f9f18100"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 42.05815224000014,
+      "avg_fetch_time": 7.009692040000023,
+      "success_count": 6
+    }
+  },
+  "http://69.30.245.50/live/cctv8.m3u8": {
+    "phash": [
+      "aafc943839da9c16",
+      "aafc943839da9c16",
+      "aafc943839da9c16",
+      "aafc943839da9c16",
+      "aafc943839da9c16",
+      "b21ceae2f135862e"
+    ],
+    "ahash": [
+      "dfffffe000000021",
+      "dfffffe000000021",
+      "dfffffe000000021",
+      "dfffffe000000021",
+      "dfffffe000000021",
+      "c40c0406e7ffefef"
+    ],
+    "dhash": [
+      "32ceec01dba7e9cb",
+      "32ceec01dba7e9cb",
+      "32ceec01dba7e9cb",
+      "32ceec01dba7e9cb",
+      "32ceec01dba7e9cb",
+      "9c383c3e0bed0e9b"
+    ],
+    "whash": [
+      "ffffffe000010521",
+      "ffffffe000010521",
+      "ffffffe000010521",
+      "ffffffe000010521",
+      "ffffffe000010521",
+      "80040402e7ffefef"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 12.332804114000055,
+      "avg_fetch_time": 2.0554673523333427,
+      "success_count": 6
+    }
+  },
+  "http://107.150.60.122/live/cetv3.m3u8": {
+    "phash": [
+      "f3ea08b59c4ad90d",
+      "e3eb08b5944adb0d",
+      "f3eb08b5944ad90d",
+      "c1e512f33d429f0b",
+      "c1e512f33d429f0b",
+      "c1e512f33d429f0b"
+    ],
+    "ahash": [
+      "fde5e8edeee40000",
+      "fde5e0edeee40000",
+      "fde5e8edeeec0000",
+      "0e7efafbfaf80001",
+      "0e7efafbfaf80001",
+      "0e7efafbfaf80001"
+    ],
+    "dhash": [
+      "a9c949c9ca88d9f1",
+      "a9c949c9ca88d1f1",
+      "89c949c9ca88d9f1",
+      "5ccae2a2528081ff",
+      "5ccae2a2528081ff",
+      "5ccae2a2528081ff"
+    ],
+    "whash": [
+      "fde5e8edeee80000",
+      "fde5e8edeee80000",
+      "fde5e8edeee80000",
+      "067efafbf8f80001",
+      "067efafbf8f80001",
+      "067efafbf8f80001"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 7.777756862000047,
+      "avg_fetch_time": 1.296292810333341,
+      "success_count": 6
+    }
+  },
+  "http://74.91.26.218:82/live/cctv4hd.m3u8": {
+    "phash": [
+      "f5b5842e9ec6059c",
+      "f5b5842e9ec6059c",
+      "f5b5842e9ec6059c",
+      "f5b5852ebec010dc",
+      "f5b5852ebec010dc",
+      "f5b5852ebec010dc"
+    ],
+    "ahash": [
+      "fffbffea800000de",
+      "fffbffea800000de",
+      "fffbffea800000de",
+      "ffebffea800000de",
+      "ffebffea800000de",
+      "ffebffea800000de"
+    ],
+    "dhash": [
+      "36165654159530b4",
+      "36165654159530b4",
+      "36165654159530b4",
+      "16561654159530b4",
+      "16561654159530b4",
+      "16561654159530b4"
+    ],
+    "whash": [
+      "ffefefe68000001e",
+      "ffefefe68000001e",
+      "ffefefe68000001e",
+      "ffefefe68000001e",
+      "ffefefe68000001e",
+      "ffefefe68000001e"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 9.897110378999969,
+      "avg_fetch_time": 1.6495183964999949,
+      "success_count": 6
+    }
+  },
+  "http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=http&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000068": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[mpegts @ 0x5dcafc739f00] PES packet size mismatch\n[mpegts @ 0x5dcafc739f00] Packet corrupt (stream = 1, dts = 2679272407).\n[in#0/mpegts @ 0x5dcafc739c40] could not seek to position 29773.533\nInput #0, mpegts, from 'http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=http&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000068':\n  Duration: 00:00:05.66, start: 29764.533411, bitrate: 1 kb/s\n  Program 701 \n    Metadata:\n      service_name    : LiaoNingDuShi\n      service_provider: Harmonic\n  Stream #0:0[0x2bf]: Video: mpeg2video (Main) ([2][0][0][0] / 0x0002), yuv420p(tv, top first), 720x576 [SAR 16:15 DAR 4:3], 25 fps, 25 tbr, 90k tbn, start 29765.028656\n    Side data:\n      cpb: bitrate max/min/avg: 3500000/0/0 buffer size: 1802240 vbv_delay: N/A\n  Stream #0:1[0x2c0]: Audio: mp2 ([4][0][0][0] / 0x0004), 48000 Hz, stereo, s16p, 192 kb/s, start 29764.533411\nStream mapping:\n  Stream #0:0 -> #0:0 (mpeg2video (native) -> png (native))\nPress [q] to stop, [?] for help\n[vf#0:0 @ 0x5dcafc745f80] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 720x576 [SAR 16:15 DAR 4:3], q=2-31, 200 kb/s, 25 fps, 90k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x5dcafca19d00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x5dcafca19d00] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.01"
+    },
+    "stats": {
+      "total_fetch_time": 70.9627411309998,
+      "avg_fetch_time": 10.137534447285686,
+      "success_count": 7
+    }
+  },
+  "http://204.12.221.218:8181/3m1080p/cctv14.m3u8": {
+    "phash": [
+      "f99aaa25a6916a9a",
+      "f99aaa25a6916a9a",
+      "f99aaa25a6916a9a",
+      "f99aaa25a6916a9a",
+      "f858a7b387a4998c",
+      "f858a7b387a4998c"
+    ],
+    "ahash": [
+      "ffc8ccdeb2c0caff",
+      "ffc8ccdeb2c0caff",
+      "ffc8ccdeb2c0caff",
+      "ffc8ccdeb2c0caff",
+      "ffc0d8c8c8c8c7ff",
+      "ffc0d8c8c8c8c7ff"
+    ],
+    "dhash": [
+      "2b1999baa2829a05",
+      "2b1999baa2829a05",
+      "2b1999baa2829a05",
+      "2b1999baa2829a05",
+      "1d91b1b191998665",
+      "1d91b1b191998665"
+    ],
+    "whash": [
+      "ffc8ccce8200c8f7",
+      "ffc8ccce8200c8f7",
+      "ffc8ccce8200c8f7",
+      "ffc8ccce8200c8f7",
+      "ffc0d8c0c8c8c2f7",
+      "ffc0d8c0c8c8c2f7"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 10.383888193999724,
+      "avg_fetch_time": 1.7306480323332873,
+      "success_count": 6
+    }
+  },
+  "http://stream10.jlntv.cn/yongji/sd/live.m3u8": {
+    "phash": [
+      "e94416b924ee2b37",
+      "c1fc334b6d9c381c",
+      "f9dd19a2068f3aa8",
+      "91946e1b5de6291d",
+      "94c94f3b79e42c38",
+      "b5c0cf2b39d2423d"
+    ],
+    "ahash": [
+      "00fca1f9cbf9ff00",
+      "3c7efffe38383800",
+      "cce8f8f0e0e1e1c0",
+      "3e7fffff1e000000",
+      "7f7fff7f06060000",
+      "ffffffff03000200"
+    ],
+    "dhash": [
+      "90b053a3939b2b16",
+      "f0f0b0b0f2c0f0d8",
+      "1918100085898383",
+      "f8f8f8f8f8fbf0f0",
+      "f8fcfcfcbcfcfcf4",
+      "f0f8e69e1e9e1e36"
+    ],
+    "whash": [
+      "00fca0f9c1fdff00",
+      "3c7efefe38381800",
+      "dcf8f8f0e0e1e1c0",
+      "3e7fffff1e000000",
+      "7f7fff7f000e0000",
+      "ffffffff00000000"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 24.840482457999883,
+      "avg_fetch_time": 4.1400804096666475,
+      "success_count": 6
+    }
+  },
+  "http://198.204.228.26/live/cctv11hd.m3u8": {
+    "phash": [
+      "decd22304bff6083",
+      "c5b5992fb262263a",
+      "b2d3d91cc4eec069",
+      "d5d8da3be4e4218c",
+      "86a4a519794bbd66",
+      "fcc3c11c3d60d28f"
+    ],
+    "ahash": [
+      "3c96ba9a128687a5",
+      "ff7e766664203038",
+      "cf8fc727060783cf",
+      "fe7efee20000e0f6",
+      "7f772704043c3cf4",
+      "fffffcc083808080"
+    ],
+    "dhash": [
+      "69242632222c654d",
+      "c2b2ccccccc4e2e0",
+      "1a180cec8c0c1b1b",
+      "14d0d486eadac4cc",
+      "f3ecedb529f9c94c",
+      "20080d162f343606"
+    ],
+    "whash": [
+      "3c96fa9a1606a7a5",
+      "ff7e6e6664203038",
+      "cf8f4707060783cf",
+      "fefcfee20000e0e6",
+      "3f371704143c3cfc",
+      "fffffec0838080c0"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 20.585771190000173,
+      "avg_fetch_time": 3.430961865000029,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd": {
+    "phash": [
+      "decd22304bff6083",
+      "86a4a519794bbd66",
+      "c5d8d82ff4f1848c",
+      "b6d09919c7ee864c",
+      "dd7ef28785a0d0b0",
+      "b6d09919c7ee864c"
+    ],
+    "ahash": [
+      "3c96ba9a128687a5",
+      "7f772704043c3cf4",
+      "fefefee20020e0fe",
+      "8fcfc7e70307878f",
+      "fc98c8181b18597c",
+      "8fcfc7e70307878f"
+    ],
+    "dhash": [
+      "69242632222c654d",
+      "f3ecedb529f9c94c",
+      "14d0d486e6c6c6cc",
+      "5f9cacae0e2e3f3f",
+      "283110b272f2b3d0",
+      "5f9cacae0e2e3f3f"
+    ],
+    "whash": [
+      "3c96fa9a1606a7a5",
+      "3f371704143c3cfc",
+      "fefefee20000c0f2",
+      "8fc7c7630307838f",
+      "fe88c8181b187f7c",
+      "8fc7c7630307838f"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.70828173999996,
+      "avg_fetch_time": 3.2847136233333267,
+      "success_count": 6
+    }
+  },
+  "http://120.76.248.139/live/bfgd/4200000100.m3u8": {
+    "phash": [
+      "b8740f78b379424d",
+      "b9780fd34ccc98cc",
+      "b0f007b303cd1bcf",
+      "9575785d0e5a0b78",
+      "945abe7a8e61226b",
+      "ca583587daa1a6e6"
+    ],
+    "ahash": [
+      "81dfd2cfcfcc083f",
+      "8f8787834f4f2f1f",
+      "07c7c7cf4f0f0f1f",
+      "02672e362e3e0c1f",
+      "88bc7e7e2400037f",
+      "ed1858f87c3e2f1f"
+    ],
+    "dhash": [
+      "2fb4341c9d99b2fe",
+      "1a1f36b69ad8587d",
+      "1e1fbfbe9a9f7e7c",
+      "6ececececedefaf9",
+      "6938dcd4d4d4d27c",
+      "99b3a971e1e8defd"
+    ],
+    "whash": [
+      "00dfc2ce4fcd083f",
+      "8b8307034f4f2f1f",
+      "0787474f0f0f0f0f",
+      "026e2e363e3e0c3f",
+      "80fc3c7e2c1403ff",
+      "cd1850f87c3c271f"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 31.890915687999836,
+      "avg_fetch_time": 5.31515261466664,
+      "success_count": 6
+    }
+  },
+  "http://stream2.jlntv.cn/qg/sd/live.m3u8": {
+    "phash": [
+      "ad52ad52ad52ad52",
+      "ad52ad52ad52ad52",
+      "ad52ad52ad52ad52",
+      "ad52ad52ad52ad52",
+      "ad52ad52ad52ad52",
+      "ad52ad52ad52ad52"
+    ],
+    "ahash": [
+      "0000000000000003",
+      "0000000000000003",
+      "0000000000000003",
+      "0000000000000003",
+      "0000000000000003",
+      "0000000000000003"
+    ],
+    "dhash": [
+      "0000000000000003",
+      "0000000000000003",
+      "0000000000000003",
+      "0000000000000003",
+      "0000000000000003",
+      "0000000000000003"
+    ],
+    "whash": [
+      "0000000000000103",
+      "0000000000000103",
+      "0000000003030303",
+      "0000000000000103",
+      "0000000000000103",
+      "0000000000000103"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 21.93780088199992,
+      "avg_fetch_time": 3.6563001469999867,
+      "success_count": 6
+    }
+  },
+  "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8": {
+    "phash": [
+      "8e5d0eb88758b497",
+      "f0f30c328e9c8e1f",
+      "f1f60d363c8f1c03",
+      "f4f30db12e8b1c07",
+      "f4f21d9b0e8b1c07",
+      "f4f21d9b0e8b1c07"
+    ],
+    "ahash": [
+      "1830c3608fcf103f",
+      "e7e7e7e7c6c2d290",
+      "e7e6e7e7c2c2e888",
+      "e7e7e7e7c2c2f090",
+      "e7e7e7e7e2c2c090",
+      "e7e7e7e7e2c2c090"
+    ],
+    "dhash": [
+      "7567a2835c17316d",
+      "0c8c9c9c9c96b636",
+      "0c8c9c9c14169212",
+      "0c8c8c8c84169636",
+      "0c8c8d8404169636",
+      "0c8c8d8404169636"
+    ],
+    "whash": [
+      "bcb0c340cf8f113f",
+      "e7e6e7e7c4c0c090",
+      "e7e6e7e6e0c0e880",
+      "e6e6e7e6e0c0f090",
+      "e7e6e7e6e0c0e090",
+      "e7e6e7e6e0c0e090"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 20.30426812999974,
+      "avg_fetch_time": 3.38404468833329,
+      "success_count": 6
+    }
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub": {
+    "phash": [
+      "ae505037b34c9e9d",
+      "fcc3c11c3d60d28f",
+      "c5d8d82ff4f1848c",
+      "d191462c8ae9ecbb",
+      "b6d09919c7ee864c",
+      "dd7ef28785a0d0b0"
+    ],
+    "ahash": [
+      "0000999183b39399",
+      "fffffcc083808080",
+      "fefefee20020e0fe",
+      "7e6eee4f0fc260fc",
+      "8fcfc7e70307878f",
+      "fc98c8181b18597c"
+    ],
+    "dhash": [
+      "3bb337276f677737",
+      "20080d162f343606",
+      "14d0d486e6c6c6cc",
+      "d4cc98983a26c0e1",
+      "5f9cacae0e2e3f3f",
+      "283110b272f2b3d0"
+    ],
+    "whash": [
+      "08019993b3b3b3bf",
+      "fffffec0838080c0",
+      "fefefee20000c0f2",
+      "7a6cee6f0fc06070",
+      "8fc7c7630307838f",
+      "fe88c8181b187f7c"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 23.406135121000034,
+      "avg_fetch_time": 3.901022520166672,
+      "success_count": 6
+    }
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub": {
+    "phash": [
+      "b6d09919c7ee864c",
+      "b6d09919c7ee864c",
+      "dd7ef28785a0d2a0",
+      "b6d09919c7ee864c",
+      "91946c259ef313dc",
+      "dd7ef28785a0d0b0"
+    ],
+    "ahash": [
+      "8fcfc7e70307878f",
+      "8fcfc7e70307878f",
+      "fc98c8181b185b7c",
+      "8fcfc7e70307878f",
+      "7252ffed1f01e080",
+      "fc98c8181b18597c"
+    ],
+    "dhash": [
+      "5f9cacae0e2e3f3f",
+      "5f9cacae0e2e3f3f",
+      "283110b272f2b3d0",
+      "5f9cacae0e2e3f3f",
+      "96b6b8d9eaca0b93",
+      "283110b272f2b3d0"
+    ],
+    "whash": [
+      "8fc7c7630307838f",
+      "8fc7c7630307838f",
+      "fc98d8181b187b7c",
+      "8fc7c7630307838f",
+      "4a72ffef3f02e000",
+      "fe88c8181b187f7c"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 20.639526530999774,
+      "avg_fetch_time": 3.4399210884999625,
+      "success_count": 6
+    }
+  },
+  "http://120.76.248.139/live/bfgd/4200000246.m3u8": {
+    "phash": [
+      "f39ccccc63313263",
+      "f1b8885b5c5466e5",
+      "cdf9612756522b62",
+      "dca6b252d343ec1c",
+      "e699194c36593b6c",
+      "f09a8fec247153d8"
+    ],
+    "ahash": [
+      "ffffe7e5e5c5e3e1",
+      "dfcfc7c680808c84",
+      "e0ead8f8b0f878f8",
+      "ffdf9bda98900098",
+      "007ffffff3f0f000",
+      "ffffccc4c2c0c000"
+    ],
+    "dhash": [
+      "909c5d49490d4f4f",
+      "989b9c3e1a4d580d",
+      "4292b3206442d080",
+      "c932323232323333",
+      "f1dcccc4e727870c",
+      "49b59c9c95841606"
+    ],
+    "whash": [
+      "feecc5e5e4c4c180",
+      "dfcfc7c68284cc84",
+      "e0e8d8f8b0f078f8",
+      "ffdf9bda98900088",
+      "007ffffff1e04000",
+      "ffffcec4c2c0c080"
+    ],
+    "error": {
+      "fail_count": 1,
+      "timeout_count": 1,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 42.30887147400006,
+      "avg_fetch_time": 5.288608934250007,
+      "success_count": 8
+    }
+  },
+  "http://120.76.248.139/live/bfgd/4200000092.m3u8": {
+    "phash": [
+      "d33e64c39c3033c7",
+      "8c6931a55dca1ae7",
+      "8d7a31a159c21dee",
+      "8e2d31a55dce1a63",
+      "8e6d30a15dc69eca",
+      "c2031d5bff6a82b4"
+    ],
+    "ahash": [
+      "2020040c3c6c646d",
+      "031310383b3f3f3e",
+      "091130383b3b3b3a",
+      "1303113839373f3e",
+      "130331383b3f3f3c",
+      "080076f4fcec81b2"
+    ],
+    "dhash": [
+      "6c4c4c7949c9d9d9",
+      "32a361606665e5f4",
+      "33a3616163e2e2f2",
+      "36a6636363e5e5f4",
+      "36a2636263e5e5fc",
+      "69ca8cc408c92766"
+    ],
+    "whash": [
+      "a424848cfcece47f",
+      "031311383b3f3f3e",
+      "0b11393c3b3b3b3a",
+      "13033138393f3f3e",
+      "130331383b3f3f2e",
+      "040276f4feecd1b2"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 34.45415023700002,
+      "avg_fetch_time": 5.742358372833337,
+      "success_count": 6
+    }
+  },
+  "http://125.65.94.91:12351/live": {
+    "phash": [
+      "9c3ca7995ccc7072",
+      "bac0b265c33f6691",
+      "c90df0d3cf2836d1",
+      "c5dc9292323a3ced",
+      "c882f7aec8e3964c",
+      "d07a1ededee02107"
+    ],
+    "ahash": [
+      "9f9f0018181fffaf",
+      "fddc9c9c8e838787",
+      "40000139b8e0f9f8",
+      "fffff000f0400000",
+      "ffffe7181000c000",
+      "000000f0ffffffff"
+    ],
+    "dhash": [
+      "366e363232d25349",
+      "159529395c2e191d",
+      "8aa2a273708c9322",
+      "c8c0a2228280c2c2",
+      "c9518db1f12e0730",
+      "adac8e80f0d0f0f0"
+    ],
+    "whash": [
+      "9f1f0018081fbfaf",
+      "fcdc9c9c8e808787",
+      "42121039f8e2fbfb",
+      "fffff8e0f0f00000",
+      "ffffff181080e080",
+      "000000e0ffff7f7e"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 42.67129494799997,
+      "avg_fetch_time": 7.111882491333328,
+      "success_count": 6
+    }
+  },
+  "http://173.208.212.130:8181/720p/haws.m3u8": {
+    "phash": [
+      "e57da6025ea80dd3",
+      "e57da6025ea80dd3",
+      "e56fa20279888df3",
+      "a077a4487ca8af79",
+      "a077a4487ca8af79",
+      "e252d9658ea2953d"
+    ],
+    "ahash": [
+      "00808081f87bffff",
+      "00808081f87bffff",
+      "01808300c83fffff",
+      "02060301c83f7f7f",
+      "02060301c83f7f7f",
+      "e0e0c4e4b063e3fd"
+    ],
+    "dhash": [
+      "8606121312c283c2",
+      "8606121312c283c2",
+      "8747461618e283c6",
+      "9e8c0f0f19e3a386",
+      "9e8c0f0f19e3a386",
+      "84848c0d65cecbc1"
+    ],
+    "whash": [
+      "00808091f87bffff",
+      "00808091f87bffff",
+      "01808310c87fffff",
+      "0302c381c83f7f7f",
+      "0302c381c83f7f7f",
+      "c0e0c4e5b162e3fd"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 13.802834054000073,
+      "avg_fetch_time": 2.3004723423333453,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq": {
+    "phash": [
+      "d191462c8ae9ecbb",
+      "d191462c8ae9ecbb",
+      "dd7ef28785a0d2a0",
+      "d5e5e59c121813f3",
+      "f6fee98794688130",
+      "d5e5e79c021a1be1"
+    ],
+    "ahash": [
+      "7e6eee4f0fc260fc",
+      "7e6eee4f0fc260fc",
+      "fc98c8181b185b7c",
+      "fef2ec1c0c1e3e3c",
+      "fec1c0a62e34107f",
+      "fef2ea1c1c1e1e3c"
+    ],
+    "dhash": [
+      "d4cc98983a26c0e1",
+      "d4cc98983a26c0e1",
+      "283110b272f2b3d0",
+      "0646487cbc787868",
+      "28232f2c4c6ca396",
+      "06465af8bc7c7c68"
+    ],
+    "whash": [
+      "7a6cee6f0fc06070",
+      "7a6cee6f0fc06070",
+      "fc98d8181b187b7c",
+      "f6f2ec1c0c0e3e2c",
+      "fec1c0a62e34507f",
+      "f6f2e81c1c1e1e2c"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 21.76468260000013,
+      "avg_fetch_time": 3.6274471000000212,
+      "success_count": 6
+    }
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub": {
+    "phash": [
+      "d191462c8ae9ecbb",
+      "f8efc1c22f1e304c",
+      "ba81d56f407cc713",
+      "dc58b4ec4bc3ac0b",
+      "d5e5e79c021a1be1",
+      "a700f81ffd03d42b"
+    ],
+    "ahash": [
+      "7e6eee4f0fc260fc",
+      "ffebc38785c4c0c1",
+      "b23fbf510381823e",
+      "808c0cf8f8f7ffff",
+      "fef2ea1c1c1e1e3c",
+      "1b276f27273721cb"
+    ],
+    "dhash": [
+      "d4cc98983a26c0e1",
+      "0b0b1f0f2d899f97",
+      "62d869b79d2b14dc",
+      "283c38e8e3e7e7af",
+      "06465af8bc7c7c68",
+      "f3cdcccc4c444f1b"
+    ],
+    "whash": [
+      "7a6cee6f0fc06070",
+      "ffebc78385c4c0c0",
+      "fa3fbf410581823e",
+      "00040cf0f0f77fdf",
+      "f6f2e81c1c1e1e2c",
+      "1f032f27272701df"
+    ],
+    "error": {
+      "fail_count": 2,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 2,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 23.386451316000148,
+      "avg_fetch_time": 3.897741886000025,
+      "success_count": 6
+    }
+  },
+  "http://stream2.jlntv.cn/ja/sd/live.m3u8": {
+    "phash": [
+      "b1985aaa87f06bd1",
+      "a8c5070507de0fbf",
+      "d28f6ce503743713",
+      "e59ac6323e590c9d",
+      "d28e6ced1b509792",
+      "95c400bdebe52bd4"
+    ],
+    "ahash": [
+      "4f0ece6363c3c200",
+      "7a5bddddd911dd05",
+      "f33c3c3c3de0c000",
+      "c1f7db8283c2e2f2",
+      "f3763c2c2dc6c040",
+      "fedefe9e8e8e8e06"
+    ],
+    "dhash": [
+      "b4b696d6d61fbe96",
+      "d293b1b5b3b1b1b9",
+      "86e178f9e98ea6a6",
+      "ab86b2a22e8a8226",
+      "16e4ecc9c98ca48a",
+      "94b42c2c3e3ebeba"
+    ],
+    "whash": [
+      "5f0ede6b63c3c600",
+      "785bcddd99115d01",
+      "f73c3c3c3df2c200",
+      "c1f75ac283c2e2f2",
+      "fb743c6c2de6c240",
+      "dede9e9e8e060e04"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 27.729790168000136,
+      "avg_fetch_time": 4.621631694666689,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd": {
+    "phash": [
+      "d5e5e59c121813f3",
+      "d5e5e59c121813f3",
+      "94106b58d86f1fa7",
+      "dc58b4ec4bc3ac0b",
+      "b19b4e6a8c5a93a5",
+      "a700f81ffd03d42b"
+    ],
+    "ahash": [
+      "fef2ec1c0c1e3e3c",
+      "fef2ec1c0c1e3e3c",
+      "007e1f1f5f1e00ff",
+      "808c0cf8f8f7ffff",
+      "dfef4fcfc3c04036",
+      "1b276f27273721cb"
+    ],
+    "dhash": [
+      "0646487cbc787868",
+      "0646487cbc787868",
+      "918eaebebeb64d8c",
+      "283c38e8e3e7e7af",
+      "375959d9979d89e6",
+      "f3cdcccc4c444f1b"
+    ],
+    "whash": [
+      "f6f2ec1c0c0e3e2c",
+      "f6f2ec1c0c0e3e2c",
+      "007e1f1e5e1e00ff",
+      "00040cf0f0f77fdf",
+      "5fef0fefc3400016",
+      "1f032f27272701df"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 15.114810099999886,
+      "avg_fetch_time": 2.5191350166666475,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd": {
+    "phash": [
+      "d3c0a51b32af5e94",
+      "b3d70cdc15710778",
+      "f6ffe98794688030",
+      "dc58b4ec4bc3ac0b",
+      "9ac0a51f99af5691",
+      "90c0211fbdef56d1"
+    ],
+    "ahash": [
+      "7f7e7c6ccc0c2b2b",
+      "daffe7e7e7e7c303",
+      "fec1c0a63e34107f",
+      "808c0cf8f8f7ffff",
+      "7f7c7c9c9c0c0b0b",
+      "7f7c7c9c9c0c0b0b"
+    ],
+    "dhash": [
+      "d2d894981959dbda",
+      "32ca4dcd8dcc9ed6",
+      "28232f2c4c6ca396",
+      "283c38e8e3e7e7af",
+      "d2b0a47039795bda",
+      "d2b0a4383c38dbda"
+    ],
+    "whash": [
+      "7f7c7ccc8c0c290b",
+      "00ee6747c7e7c303",
+      "fec1c0a62e34507f",
+      "00040cf0f0f77fdf",
+      "7f7c7c3c9c1c090a",
+      "7f7c7c3c9c1c090a"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 15.786397072999875,
+      "avg_fetch_time": 2.6310661788333127,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd": {
+    "phash": [
+      "f6fee98794688130",
+      "d5e5e79c021a1be1",
+      "f6ffe98794688030",
+      "e676630352cb1fa4",
+      "ac7c93c2ce9b7086",
+      "fec3813e6d40838f"
+    ],
+    "ahash": [
+      "fec1c0a62e34107f",
+      "fef2ea1c1c1e1e3c",
+      "fec1c0a63e34107f",
+      "24c0d294143f7ff3",
+      "ffc3c3c3d3c33f7e",
+      "fffffdc083808081"
+    ],
+    "dhash": [
+      "28232f2c4c6ca396",
+      "06465af8bc7c7c68",
+      "28232f2c4c6ca396",
+      "8d943425acebe387",
+      "f69eb626269ef8e8",
+      "201809172f353436"
+    ],
+    "whash": [
+      "fec1c0a62e34507f",
+      "f6f2e81c1c1e1e2c",
+      "fec1c0a62e34507f",
+      "44c0c2d414377ff7",
+      "7fc3838383033e3e",
+      "ffffffc083808080"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 14.191988813999956,
+      "avg_fetch_time": 2.3653314689999925,
+      "success_count": 6
+    }
+  },
+  "https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8": {
+    "phash": [
+      "f98d07721a79302f",
+      "f2ba2d0d07474ada",
+      "eae1551a3abe348c",
+      "e0681f965f8d0756",
+      "f47708802ffd6d09",
+      "d1d12e2e2e6a2b36"
+    ],
+    "ahash": [
+      "00fffffdf9e0c000",
+      "00dfffec04000000",
+      "00e0fbffffff9c00",
+      "00c3f3f3e4ffff00",
+      "00c6c0e7ffffff00",
+      "00feeefee6008000"
+    ],
+    "dhash": [
+      "4c12b33331910061",
+      "2e391d8d8d66c4dd",
+      "90c2a32b39393151",
+      "97af8383858c8681",
+      "0c9c140c0c8cbcb0",
+      "649c989c0c4405cd"
+    ],
+    "whash": [
+      "00fffbfdf9c0c000",
+      "00ffffede7203400",
+      "00e0f3fbfd9c9d00",
+      "00c3f1e3656fff00",
+      "00c6c0e7effede00",
+      "00fefefeee60e000"
+    ],
+    "error": {
+      "fail_count": 1,
+      "timeout_count": 1,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 57.9904048169999,
+      "avg_fetch_time": 8.284343545285699,
+      "success_count": 7
+    }
+  },
+  "http://120.76.248.139/live/bfgd/4200000483.m3u8": {
+    "phash": [
+      "f06b2f52ea95d482",
+      "e83b6b6e92c98493",
+      "b025c3069b93cf76",
+      "da20a535b51b4d8f",
+      "8ca3a17db45a44db",
+      "d10cfe72e3999d02"
+    ],
+    "ahash": [
+      "0081ffe3fdfeffe7",
+      "0081ffcfe7f3fbe7",
+      "e7c3c3c3c3c3c7e7",
+      "474558cc98183c7e",
+      "5b5f1d9c98901833",
+      "602018386ceeecff"
+    ],
+    "dhash": [
+      "0b0b9296919c9e8e",
+      "2b0b9a9a8c96928e",
+      "cc96161a1e968ecc",
+      "9e9d991930a078d1",
+      "9793f939313533f6",
+      "866672d2d8989c18"
+    ],
+    "whash": [
+      "0081dac3dcee7ec3",
+      "0081cec3e7c3fbc3",
+      "47c3c38383c3c3e7",
+      "4745dccc98583c7d",
+      "5b5f1d9d9c901833",
+      "602038786cececff"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 35.0851327339999,
+      "avg_fetch_time": 5.8475221223333165,
+      "success_count": 6
+    }
+  },
+  "https://event.pull.hebtv.com/live/live101.m3u8": {
+    "phash": [
+      "9ae479a6a49a86f4",
+      "eaade3c21a4d407b",
+      "d21a3175db3649a6",
+      "95e2b0d5c585c2fc",
+      "c6dc2032dab56d6a",
+      "e6db829dc5b23854"
+    ],
+    "ahash": [
+      "fe087e3f373f0c08",
+      "fffffb1000600000",
+      "8c0c7cfcb4c286cc",
+      "ff00007ffefe9e1a",
+      "143c723cbc832778",
+      "fff4c0e0f0c3e3e1"
+    ],
+    "dhash": [
+      "7030b4ede66d1899",
+      "49679737ad8d4549",
+      "1899c9d169860c19",
+      "8abe3ec222603e72",
+      "b5eda270690eced3",
+      "1ac90903060707c7"
+    ],
+    "whash": [
+      "fe087e3f37370808",
+      "ffffff9380602000",
+      "8c4c7dfcf4c086cc",
+      "ff00007efe7a1e12",
+      "d53c3abcbde00370",
+      "fff0c0e0e0c1e3e1"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 51.12000199399995,
+      "avg_fetch_time": 8.520000332333325,
+      "success_count": 6
+    }
+  },
+  "https://liveout.btzx.com.cn/3pyc0h/dbfvwu.m3u8": {
+    "phash": [
+      "942d700bcd9a4bdd",
+      "942d700bcd9a4bdd",
+      "de6324f8d78a071a",
+      "942d700bcd9a4bdd",
+      "942d700bcd9a4bdd",
+      "942d700bcd9a4bdd"
+    ],
+    "ahash": [
+      "00021e3e3e3c7c7e",
+      "00021e3e3e3c7c7e",
+      "000000fcfc9c1d3e",
+      "00021e3e3e3c7c7e",
+      "00021e3e3e3c7c7e",
+      "00021e3e3e3c7c7e"
+    ],
+    "dhash": [
+      "aeac70706ae9f484",
+      "aeac70706ae9f484",
+      "a08269617030b178",
+      "aeac70706ae9f484",
+      "aeac70706ae9f484",
+      "aeac70706ae9f484"
+    ],
+    "whash": [
+      "00061e3f3e3c7c7e",
+      "00061e3f3e3c7c7e",
+      "000034fcfcfe3d3e",
+      "00061e3f3e3c7c7e",
+      "00061e3f3e3c7c7e",
+      "00061e3f3e3c7c7e"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 73.4062055789999,
+      "avg_fetch_time": 12.234367596499984,
+      "success_count": 6
+    }
+  }
+}
