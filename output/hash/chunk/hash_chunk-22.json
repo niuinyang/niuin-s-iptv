@@ -1,0 +1,2072 @@
+{
+  "http://198.204.228.26/live/gxgj.m3u8": {
+    "phash": [
+      "e39c74603f47186b",
+      "ef8742e11cd8313e",
+      "ef8642e11ed8313e",
+      "c29e3c6173170fe8",
+      "c29e3c6173170fe8",
+      "c29e3c6173170fe8"
+    ],
+    "ahash": [
+      "00ffffbfe1606000",
+      "70f087d8a2e0f818",
+      "70f083f8a2e0f808",
+      "00debd6d60606060",
+      "00debd6d60606060",
+      "00debd6d60606060"
+    ],
+    "dhash": [
+      "161ed0484bc5ca4c",
+      "c0c03a3226c70438",
+      "c0c03a222ec20028",
+      "189475498bcd888b",
+      "189475498bcd888b",
+      "189475498bcd888b"
+    ],
+    "whash": [
+      "00ffffafe3616000",
+      "70f887fbd2f0f008",
+      "70f887fbe0f0f808",
+      "00ffbfff61606060",
+      "00ffbfff61606060",
+      "00ffbfff61606060"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 18.71710745200005,
+      "avg_fetch_time": 3.119517908666675,
+      "success_count": 6
+    }
+  },
+  "https://ls.qingting.fm/live/20198/64k.m3u8": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[hls @ 0x648525b79f00] Opening 'https://ls-hw-ot.qtfm.cn/live/20198/64k/20261217/22/2843-151-327702.ts' for reading\n[hls @ 0x648525b79f00] Opening 'https://ls-hw-ot.qtfm.cn/live/20198/64k/20261217/22/2850-176-327703.ts' for reading\n[hls @ 0x648525b79f00] Could not find codec parameters for stream 1 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size\nConsider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options\n[in#0/hls @ 0x648525b79c40] could not seek to position 27427.600\nInput #0, hls, from 'https://ls.qingting.fm/live/20198/64k.m3u8':\n  Duration: N/A, start: 27425.600000, bitrate: N/A\n  Program 0 \n    Metadata:\n      variant_bitrate : 0\n  Stream #0:0: Audio: aac (HE-AAC) ([15][0][0][0] / 0x000F), 44100 Hz, stereo, fltp, start 27425.600000\n    Metadata:\n      variant_bitrate : 0\n  Stream #0:1: Video: h264 ([27][0][0][0] / 0x001B), none, 90k tbr, 90k tbn\n    Metadata:\n      variant_bitrate : 0\nOutput #0, image2pipe, to 'pipe:':\n[out#0/image2pipe @ 0x64852650d800] Output file does not contain any stream\nError opening output file -.\nError opening output files: Invalid argument"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj": {
+    "phash": [
+      "e39c74603f47186b",
+      "ef8742e11cd8313e",
+      "eafc95a085f59690",
+      "c29e3c6173170fe8",
+      "c29e3c6173170fe8",
+      "d8d837270fce612c"
+    ],
+    "ahash": [
+      "00ffffbfe1606000",
+      "70f087d8a2e0f818",
+      "ff8181c101c1c13d",
+      "00debd6d60606060",
+      "00debd6d60606060",
+      "00ccdcfd7d440500"
+    ],
+    "dhash": [
+      "161ed0484bc5ca4c",
+      "c0c03a3226c70438",
+      "3331390ba9a91f49",
+      "189475498bcd888b",
+      "189475498bcd888b",
+      "5998b1b1a9896965"
+    ],
+    "whash": [
+      "00ffffafe3616000",
+      "70f887fbd2f0f008",
+      "ffc1cdc101c181fd",
+      "00ffbfff61606060",
+      "00ffbfff61606060",
+      "00dedcfffd451500"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.29146314400009,
+      "avg_fetch_time": 3.2152438573333484,
+      "success_count": 6
+    }
+  },
+  "http://198.204.228.26/live/chcjt.m3u8": {
+    "phash": [
+      "bf8a487540755b55",
+      "b9e5724a4d1c4c5d",
+      "b9e572ca4d1c495c",
+      "b9e5724a4d1c4c5d",
+      "8db97246604d677c",
+      "8db97246604d677c"
+    ],
+    "ahash": [
+      "009f9f97178f8700",
+      "00efdbfbfbfd0d00",
+      "00efdbbbfbfd0f00",
+      "00efdbfbfbfd0d00",
+      "009f9b3b3f3f3b00",
+      "009f9b3b3f3f3b00"
+    ],
+    "dhash": [
+      "2b3f7e6e665e5652",
+      "8e8c3232f3591d2c",
+      "0c8b9232b3d91d2c",
+      "8e8c3232f3591d2c",
+      "393a32f3f2626230",
+      "393a32f3f2626230"
+    ],
+    "whash": [
+      "009f9fb7978f8700",
+      "00ef9bbbfb1d0d00",
+      "00ef5abb5b7d0f00",
+      "00ef9bbbfb1d0d00",
+      "009f9b1b3f3f3b00",
+      "009f9b1b3f3f3b00"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.988271665999946,
+      "avg_fetch_time": 3.331378610999991,
+      "success_count": 6
+    }
+  },
+  "http://198.204.228.26/live/chcdz.m3u8": {
+    "phash": [
+      "e8c455ba193c3a1f",
+      "e8c455ba193c3a1f",
+      "e1f65ca827450f0f",
+      "84b2734d5c565747",
+      "84b2734d5c565747",
+      "86e479785e86073b"
+    ],
+    "ahash": [
+      "80f3f3d1c1c7dd00",
+      "80f3f3d1c1c7dd00",
+      "80f4ef7373dbc000",
+      "000f3f3f7f1f0000",
+      "000f3f3f7f1f0000",
+      "00c43f3f3e1e0000"
+    ],
+    "dhash": [
+      "a3c7a7a3970d3520",
+      "a3c7a7a3970d3520",
+      "a2ac44c6c7b3a880",
+      "bedefcfdf6f2e8a5",
+      "bedefcfdf6f2e8a5",
+      "aa9a6e6ce8b8e481"
+    ],
+    "whash": [
+      "00ffd1d1e1e5fd00",
+      "00ffd1d1e1e5fd00",
+      "00fcbff3734be800",
+      "003f3f3f7f3f1000",
+      "003f3f3f7f3f1000",
+      "00fe3f3f3e5f5000"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 21.125183022999977,
+      "avg_fetch_time": 3.520863837166663,
+      "success_count": 6
+    }
+  },
+  "http://173.208.234.146/live/lbchuangguandong.m3u8": {
+    "phash": [
+      "fd7a2924c4f6321a",
+      "d265228d7c4be533",
+      "d10b6d9827f66907",
+      "970a6d90076ef987",
+      "970a6d90076ef987",
+      "b3166af41325786b"
+    ],
+    "ahash": [
+      "c088cce69282839b",
+      "000440dcdeff7f87",
+      "0008080c1edefee2",
+      "000000042edffffb",
+      "000000042edffffb",
+      "0004000eeffff3f9"
+    ],
+    "dhash": [
+      "2e3b191436363a72",
+      "c5cdcd313872f90d",
+      "79d8dadcd8382c46",
+      "71c8c9dcdc982e4a",
+      "71c8c9dcdc982e4a",
+      "2cede9dc189c4b4b"
+    ],
+    "whash": [
+      "c0c8ccfe968283bf",
+      "000440d8feff7f87",
+      "0008080e7efefefe",
+      "0000040e2effffff",
+      "0000040e2effffff",
+      "0004000eeffffbf9"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 22.85601548299985,
+      "avg_fetch_time": 3.8093359138333085,
+      "success_count": 6
+    }
+  },
+  "https://live.metshop.top/huya/11601966": {
+    "phash": [
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363"
+    ],
+    "ahash": [
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00"
+    ],
+    "dhash": [
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3"
+    ],
+    "whash": [
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 23.028321326999958,
+      "avg_fetch_time": 3.838053554499993,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/huya/11601966": {
+    "phash": [
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363"
+    ],
+    "ahash": [
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00"
+    ],
+    "dhash": [
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3"
+    ],
+    "whash": [
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 23.635576236000134,
+      "avg_fetch_time": 3.9392627060000223,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/huya/20985816": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x639de30c7c40] could not seek to position 261353.658\nInput #0, flv, from 'https://live.ottiptv.cc/huya/20985816':\n  Metadata:\n    displayWidth    : 900\n    displayHeight   : 500\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.161\n    Server          : Tengine\n    canSeekToEnd    : true\n    videosize       : 298134238\n    old_link_info   : (hs.direct.huya.com:huyalive:1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1)n.cn-cn2277g1.42251_3880703,n.cn-56uylx.xmas_4011559\n    link_info       : n.cn-56uylx.xmas_4011559,n.cn-twxzd4.jvol_789425,n.cn-twxzd4.2mdp_5016,n.cn-9zhln9.e7ah_3970069,n.cn-9zhln9.ph21_4140751\n    fp_amode        : 0\n    fp_vmode        : 0\n    fp_coderate     : 1133068\n    e_id            : 0\n    publish_time_ms : 1797281103531\n    lastkeyframelocation: 340284782\n    fp_dispatch_expr_tag: \n    p_id            : 0\n    ab              : 0\n    s_id            : 0\n    stream_id       : hs.direct.huya.com:huyalive:1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1_264\n    encoder         : Lavf58.45.100\n    metadatacreator : Yet Another Metadata Injector for FLV - Version 1.9\n    lastkeyframetimestamp: 2495\n    h_id            : 0\n    fp_nb           : 0\n    publish_time_stamp: 1797281100\n    audiosize       : 41448113\n    server_version  : 2.0.0\n  Duration: 00:00:00.00, start: 261344.658000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 261344.658000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, start 261344.679000\n  Stream #0:2: Video: h264 (High), yuv420p(progressive), 900x500 [SAR 1:1 DAR 9:5], 25 fps, 25 tbr, 1k tbn, start 261344.698000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[h264 @ 0x639de33583c0] co located POCs unavailable\n[https @ 0x639de30c84c0] Stream ends prematurely at 854339, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x639de30c7c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x639de30de600] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 900\n    displayHeight   : 500\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.161\n    Server          : Tengine\n    canSeekToEnd    : true\n    videosize       : 298134238\n    old_link_info   : (hs.direct.huya.com:huyalive:1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1)n.cn-cn2277g1.42251_3880703,n.cn-56uylx.xmas_4011559\n    link_info       : n.cn-56uylx.xmas_4011559,n.cn-twxzd4.jvol_789425,n.cn-twxzd4.2mdp_5016,n.cn-9zhln9.e7ah_3970069,n.cn-9zhln9.ph21_4140751\n    fp_amode        : 0\n    fp_vmode        : 0\n    fp_coderate     : 1133068\n    e_id            : 0\n    publish_time_ms : 1797281103531\n    lastkeyframelocation: 340284782\n    fp_dispatch_expr_tag: \n    p_id            : 0\n    ab              : 0\n    s_id            : 0\n    stream_id       : hs.direct.huya.com:huyalive:1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1_264\n    server_version  : 2.0.0\n    metadatacreator : Yet Another Metadata Injector for FLV - Version 1.9\n    lastkeyframetimestamp: 2495\n    h_id            : 0\n    fp_nb           : 0\n    publish_time_stamp: 1797281100\n    audiosize       : 41448113\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 900x500 [SAR 1:1 DAR 9:5], q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x639de3385f00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x639de3385f00] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.61"
+    },
+    "stats": {
+      "total_fetch_time": 14.224889504000203,
+      "avg_fetch_time": 2.3708149173333672,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/yy/28265277": {
+    "phash": [
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363"
+    ],
+    "ahash": [
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00"
+    ],
+    "dhash": [
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3"
+    ],
+    "whash": [
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 27.17916956700003,
+      "avg_fetch_time": 4.529861594500005,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/yy/1353873252": {
+    "phash": [
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363"
+    ],
+    "ahash": [
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00"
+    ],
+    "dhash": [
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3"
+    ],
+    "whash": [
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 27.798514616000148,
+      "avg_fetch_time": 4.633085769333358,
+      "success_count": 6
+    }
+  },
+  "http://124.152.34.102:8030/wCMq71/wCMq71_0.m3u8": {
+    "phash": [
+      "828f79787862764d",
+      "8193766c7c7c654c",
+      "84847a5b79766c66",
+      "95a16a4b6d7c7215",
+      "95a16a4b6d7c7215",
+      "989d6d6a47224ed6"
+    ],
+    "ahash": [
+      "003f7f7f1f170f00",
+      "007f7f7f7f090000",
+      "007f777f7f3f1600",
+      "007f7e7f7f3e3e00",
+      "007f7e7f7f3e3e00",
+      "00dfde1e5f5d4f00"
+    ],
+    "dhash": [
+      "2beaecedf5f5d470",
+      "6ad9db9293dbf3b2",
+      "bbf4e6eeeaeeec84",
+      "33ccccaedee86860",
+      "33ccccaedee86860",
+      "33383cb8b9b99998"
+    ],
+    "whash": [
+      "007f7f7f15171700",
+      "007f7f7f7f090900",
+      "003f773f3f371600",
+      "007f6e7e7e2e1e00",
+      "007f6e7e7e2e1e00",
+      "00dfde1e5e5d4f00"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 30.049567850000017,
+      "avg_fetch_time": 5.008261308333336,
+      "success_count": 6
+    }
+  },
+  "http://173.208.234.146/live/vlshz.m3u8": {
+    "phash": [
+      "a41ee6988f9b19c9",
+      "a41ee6988f9b19c9",
+      "ce8e51bdb06527a8",
+      "acacfed084a3469e",
+      "acacfed084a3469e",
+      "acacfed084a3469e"
+    ],
+    "ahash": [
+      "1f03000851c1f3f3",
+      "1f03000851c1f3f3",
+      "39393139b1b1c0e0",
+      "131313133370e0f0",
+      "131313133370e0f0",
+      "131313133370e0f0"
+    ],
+    "dhash": [
+      "6d6f5bd3b3938746",
+      "6d6f5bd3b3938746",
+      "6361e3e163631291",
+      "262767e7a6a58540",
+      "262767e7a6a58540",
+      "262767e7a6a58540"
+    ],
+    "whash": [
+      "1f03001851f3f3ff",
+      "1f03001851f3f3ff",
+      "39393139b9f9e0e0",
+      "1f1b133b7370e0f0",
+      "1f1b133b7370e0f0",
+      "1f1b133b7370e0f0"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 9.482063733000132,
+      "avg_fetch_time": 1.580343955500022,
+      "success_count": 6
+    }
+  },
+  "http://204.12.221.218:8181/3m1080p/gztywq.m3u8": {
+    "phash": [
+      "c3d2a5c38b091fb6",
+      "c3d287458b6996b6",
+      "c3d285c38f4917b6",
+      "c3d2e5c38f1916b4",
+      "c3d2e5c38f1916b4",
+      "c3d2e5c38f1916b4"
+    ],
+    "ahash": [
+      "7c7c7c3c3c383838",
+      "7c7c7c3c3c383838",
+      "7c7c7c3c3c383838",
+      "7c7c7c3c3c3c3838",
+      "7c7c7c3c3c3c3838",
+      "7c7c7c3c3c3c3838"
+    ],
+    "dhash": [
+      "c8c8d8d9d0d0d2f2",
+      "c8c8d0d1d0d0d2e0",
+      "c8c8d8f1d0d0d0f2",
+      "c8c8d8f9d0d0d0f2",
+      "c8c8d8f9d0d0d0f2",
+      "c8c8d8f9d0d0d0f2"
+    ],
+    "whash": [
+      "7c7c7c3c3c383838",
+      "7c7c7c3c3c383838",
+      "7c7c7c3c3c383838",
+      "7c7c7c3c3c383838",
+      "7c7c7c3c3c383838",
+      "7c7c7c3c3c383838"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 11.973663748000149,
+      "avg_fetch_time": 1.9956106246666916,
+      "success_count": 6
+    }
+  },
+  "https://live.metshop.top/huya/26355790": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x623735c99c40] could not seek to position 69645.680\nInput #0, flv, from 'https://live.metshop.top/huya/26355790':\n  Metadata:\n    displayWidth    : 720\n    displayHeight   : 540\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.149\n    Server          : Tengine\n    link_info       : n.cn-cn3293g1.57493_783636,n.cn-cn3293g1.57484_403611,n.cn-cn3292g1.57403_1433778,n.cn-cn3292g1.57398_3306804\n    stream_id       : tx.flv.huya.com:huyalive:1099531840869-1099531840869-86814573386006528-2199063805194-10057-A-0-1_264\n    fp_dispatch_expr_tag: \n    encoder         : Lavf58.20.100\n    publish_time_ms : 1797131123269\n  Duration: 00:00:00.00, start: 69636.680000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 69636.680000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, 134 kb/s, start 69636.684000\n  Stream #0:2: Video: h264 (High), yuv420p(progressive), 720x540 [SAR 1:1 DAR 4:3], 963 kb/s, 25 fps, 25 tbr, 1k tbn, start 69636.720000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[h264 @ 0x623735dab600] co located POCs unavailable\n[https @ 0x623735c9a4c0] Stream ends prematurely at 716976, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x623735c99c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x623735cb0440] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 720\n    displayHeight   : 540\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.149\n    Server          : Tengine\n    link_info       : n.cn-cn3293g1.57493_783636,n.cn-cn3293g1.57484_403611,n.cn-cn3292g1.57403_1433778,n.cn-cn3292g1.57398_3306804\n    stream_id       : tx.flv.huya.com:huyalive:1099531840869-1099531840869-86814573386006528-2199063805194-10057-A-0-1_264\n    fp_dispatch_expr_tag: \n    publish_time_ms : 1797131123269\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 720x540 [SAR 1:1 DAR 4:3], q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x623735f57f00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x623735f57f00] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.53"
+    },
+    "stats": {
+      "total_fetch_time": 10.33491884,
+      "avg_fetch_time": 1.7224864733333334,
+      "success_count": 6
+    }
+  },
+  "https://live.metshop.top/huya/20985816": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x5b5c2d345c40] could not seek to position 261365.658\nInput #0, flv, from 'https://live.metshop.top/huya/20985816':\n  Metadata:\n    displayWidth    : 900\n    displayHeight   : 500\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.149\n    Server          : Tengine\n    canSeekToEnd    : true\n    videosize       : 298134238\n    old_link_info   : (hs.direct.huya.com:huyalive:1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1)n.cn-cn2277g1.42251_3880703,n.cn-56uylx.xmas_4011559\n    link_info       : n.cn-56uylx.xmas_4011559,n.cn-twxzd4.jvol_789425,n.cn-twxzd4.2mdp_5016,n.cn-9zhln9.e7ah_3970069,n.cn-9zhln9.ph21_4140751\n    fp_amode        : 0\n    fp_vmode        : 0\n    fp_coderate     : 1133068\n    e_id            : 0\n    publish_time_ms : 1797281103531\n    lastkeyframelocation: 340284782\n    fp_dispatch_expr_tag: \n    p_id            : 0\n    ab              : 0\n    s_id            : 0\n    stream_id       : hs.direct.huya.com:huyalive:1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1_264\n    encoder         : Lavf58.45.100\n    metadatacreator : Yet Another Metadata Injector for FLV - Version 1.9\n    lastkeyframetimestamp: 2495\n    h_id            : 0\n    fp_nb           : 0\n    publish_time_stamp: 1797281100\n    audiosize       : 41448113\n    server_version  : 2.0.0\n  Duration: 00:00:00.00, start: 261356.658000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 261356.658000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, start 261356.660000\n  Stream #0:2: Video: h264 (High), yuv420p(progressive), 900x500 [SAR 1:1 DAR 9:5], 25 fps, 25 tbr, 1k tbn, start 261356.698000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[h264 @ 0x5b5c2d5895c0] co located POCs unavailable\n[h264 @ 0x5b5c2d473700] co located POCs unavailable\n[https @ 0x5b5c2d3464c0] Stream ends prematurely at 980634, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x5b5c2d345c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x5b5c2d35c600] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 900\n    displayHeight   : 500\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.149\n    Server          : Tengine\n    canSeekToEnd    : true\n    videosize       : 298134238\n    old_link_info   : (hs.direct.huya.com:huyalive:1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1)n.cn-cn2277g1.42251_3880703,n.cn-56uylx.xmas_4011559\n    link_info       : n.cn-56uylx.xmas_4011559,n.cn-twxzd4.jvol_789425,n.cn-twxzd4.2mdp_5016,n.cn-9zhln9.e7ah_3970069,n.cn-9zhln9.ph21_4140751\n    fp_amode        : 0\n    fp_vmode        : 0\n    fp_coderate     : 1133068\n    e_id            : 0\n    publish_time_ms : 1797281103531\n    lastkeyframelocation: 340284782\n    fp_dispatch_expr_tag: \n    p_id            : 0\n    ab              : 0\n    s_id            : 0\n    stream_id       : hs.direct.huya.com:huyalive:1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1_264\n    server_version  : 2.0.0\n    metadatacreator : Yet Another Metadata Injector for FLV - Version 1.9\n    lastkeyframetimestamp: 2495\n    h_id            : 0\n    fp_nb           : 0\n    publish_time_stamp: 1797281100\n    audiosize       : 41448113\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 900x500 [SAR 1:1 DAR 9:5], q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x5b5c2d603f00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x5b5c2d603f00] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50"
+    },
+    "stats": {
+      "total_fetch_time": 10.237688800000114,
+      "avg_fetch_time": 1.7062814666666857,
+      "success_count": 6
+    }
+  },
+  "http://107.150.60.122/live/gxgj.m3u8": {
+    "phash": [
+      "b09a4ee719b94378",
+      "c6d7193960f27925",
+      "cedd193065eb4b03",
+      "b09a4ee719b94378",
+      "d9e43d3922c36633",
+      "d9e43d3922c36633"
+    ],
+    "ahash": [
+      "04d7cecfc7e7c300",
+      "00beb4f6f7842500",
+      "009ef9fbf6c40100",
+      "04d7cecfc7e7c300",
+      "10da7a7cbc988808",
+      "10da7a7cbc988808"
+    ],
+    "dhash": [
+      "3da5159c8c0e0e96",
+      "2868654dcd2d65ed",
+      "38286b66c4a5a5e5",
+      "3da5159c8c0e0e96",
+      "3332d4c171521a38",
+      "3332d4c171521a38"
+    ],
+    "whash": [
+      "00d7cdcfc7e7c300",
+      "00beb4f7f7a53500",
+      "009ef9fbf7e50500",
+      "00d7cdcfc7e7c300",
+      "10fafafcbcb89808",
+      "10fafafcbcb89808"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 9.581907753999985,
+      "avg_fetch_time": 1.5969846256666642,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/huya/26355861": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x642296010c40] could not seek to position 127730.630\nInput #0, flv, from 'https://live.ottiptv.cc/huya/26355861':\n  Metadata:\n    displayWidth    : 576\n    displayHeight   : 432\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.165\n    Server          : Tengine\n    videosize       : 308566204\n    p_id            : 0\n    fp_coderate     : 968878\n    publish_time_stamp: 1797390049\n    h_id            : 0\n    publish_time_ms : 1797390051295\n    e_id            : 0\n    lastkeyframetimestamp: 3148\n    link_info       : n.cn-56uylx.6tqc_2876054,n.cn-56uylx.j1rk_2017412,n.cn-fv1o3l.osu3_2844161\n    fp_dispatch_expr_tag: \n    fp_vmode        : 0\n    lastkeyframelocation: 361716416\n    metadatacreator : Yet Another Metadata Injector for FLV - Version 1.9\n    canSeekToEnd    : true\n    old_link_info   : (hs.direct.huya.com:huyalive:1099531840937-1099531840937-86814865443782656-2199063805330-10057-A-0-1)n.cn-cn4018g1.68688_1785534,n.cn-56uylx.6tqc_2876054\n    audiosize       : 52263967\n    ab              : 0\n    fp_amode        : 0\n    fp_nb           : 0\n    s_id            : 0\n    encoder         : Lavf58.45.100\n    stream_id       : hs.direct.huya.com:huyalive:1099531840937-1099531840937-86814865443782656-2199063805330-10057-A-0-1_264\n    server_version  : 2.0.0\n  Duration: 00:00:00.00, start: 127721.630000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 127721.630000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, start 127721.635000\n  Stream #0:2: Video: h264 (High), yuv420p(progressive), 576x432 [SAR 1:1 DAR 4:3], 25 fps, 25 tbr, 1k tbn, start 127721.670000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[h264 @ 0x6422962a0840] reference picture missing during reorder\n    Last message repeated 3 times\n[h264 @ 0x6422962a0840] Missing reference picture, default is 0\n[h264 @ 0x64229611fa00] reference picture missing during reorder\n    Last message repeated 1 times\n[h264 @ 0x64229611fa00] Missing reference picture, default is 65554\n    Last message repeated 1 times\n[h264 @ 0x6422962f4140] reference picture missing during reorder\n[h264 @ 0x6422962f4140] Missing reference picture, default is 65556\n[https @ 0x6422960114c0] Stream ends prematurely at 624078, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x642296010c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x642296027640] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 576\n    displayHeight   : 432\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.165\n    Server          : Tengine\n    videosize       : 308566204\n    p_id            : 0\n    fp_coderate     : 968878\n    publish_time_stamp: 1797390049\n    h_id            : 0\n    publish_time_ms : 1797390051295\n    e_id            : 0\n    lastkeyframetimestamp: 3148\n    link_info       : n.cn-56uylx.6tqc_2876054,n.cn-56uylx.j1rk_2017412,n.cn-fv1o3l.osu3_2844161\n    fp_dispatch_expr_tag: \n    fp_vmode        : 0\n    lastkeyframelocation: 361716416\n    metadatacreator : Yet Another Metadata Injector for FLV - Version 1.9\n    canSeekToEnd    : true\n    old_link_info   : (hs.direct.huya.com:huyalive:1099531840937-1099531840937-86814865443782656-2199063805330-10057-A-0-1)n.cn-cn4018g1.68688_1785534,n.cn-56uylx.6tqc_2876054\n    audiosize       : 52263967\n    ab              : 0\n    fp_amode        : 0\n    fp_nb           : 0\n    s_id            : 0\n    server_version  : 2.0.0\n    stream_id       : hs.direct.huya.com:huyalive:1099531840937-1099531840937-86814865443782656-2199063805330-10057-A-0-1_264\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 576x432 [SAR 1:1 DAR 4:3], q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x6422961200c0] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x6422961200c0] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.54"
+    },
+    "stats": {
+      "total_fetch_time": 9.67980165199981,
+      "avg_fetch_time": 1.6133002753333017,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/huya/11602081": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x615cf1021c40] could not seek to position 1020080.503\nInput #0, flv, from 'https://live.ottiptv.cc/huya/11602081':\n  Metadata:\n    displayWidth    : 1280\n    displayHeight   : 720\n    fps             : 30\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.162\n    Server          : Tengine\n    publish_time_stamp: 1796497696\n    stream_id       : hs.direct.huya.com:huyalive:1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1_264\n    publish_time_ms : 1796497696248\n    fp_dispatch_expr_tag: \n    old_link_info   : (hs.direct.huya.com:huyalive:1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1)n.cn-wh8ef9.ezll_1303052,n.cn-56uylx.n1lf_3258650\n    encoder         : Lavf58.45.100\n    link_info       : n.cn-56uylx.n1lf_3258650,n.cn-56uylx.2ofi_1879506,n.cn-q6se50.0eat_613574,n.cn-q6se50.c2wb_2051555\n    server_version  : 2.0.0\n  Duration: 00:00:00.00, start: 1020071.503000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 1020071.503000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, 128 kb/s, start 1020071.522000\n  Stream #0:2: Video: h264 (Main), yuv420p(progressive), 1280x720, 1395 kb/s, 30 fps, 30 tbr, 1k tbn, start 1020071.569000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[h264 @ 0x615cf10259c0] co located POCs unavailable\n[h264 @ 0x615cf127c2c0] co located POCs unavailable\n[https @ 0x615cf10224c0] Stream ends prematurely at 1115683, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x615cf1021c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x615cf1038640] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 1280\n    displayHeight   : 720\n    fps             : 30\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.162\n    Server          : Tengine\n    publish_time_stamp: 1796497696\n    stream_id       : hs.direct.huya.com:huyalive:1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1_264\n    publish_time_ms : 1796497696248\n    fp_dispatch_expr_tag: \n    old_link_info   : (hs.direct.huya.com:huyalive:1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1)n.cn-wh8ef9.ezll_1303052,n.cn-56uylx.n1lf_3258650\n    server_version  : 2.0.0\n    link_info       : n.cn-56uylx.n1lf_3258650,n.cn-56uylx.2ofi_1879506,n.cn-q6se50.0eat_613574,n.cn-q6se50.c2wb_2051555\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 1280x720, q=2-31, 200 kb/s, 30 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x615cf11310c0] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x615cf11310c0] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.47"
+    },
+    "stats": {
+      "total_fetch_time": 11.636412845000109,
+      "avg_fetch_time": 1.9394021408333515,
+      "success_count": 6
+    }
+  },
+  "http://hbzqdb.chinashadt.com:1937/live/zqzh.stream_360p/playlist.m3u8": {
+    "phash": [
+      "82bd721e7c621d55",
+      "d89f7e3021672c65",
+      "e59cf3568b12229d",
+      "d8ebe45897684693",
+      "e59c73568b13229d",
+      "903e51fc19f7268a"
+    ],
+    "ahash": [
+      "00ffffff1f3f7400",
+      "183c3c1058c0c0d0",
+      "fff3f3f3f2a000e1",
+      "f9f999981c18981e",
+      "fff3f3f3f2a000e1",
+      "0002070f7ffffe7c"
+    ],
+    "dhash": [
+      "0b4fdef3f2f8cc84",
+      "393131a9b1a58d21",
+      "c4c686e666260bcb",
+      "a323333131313136",
+      "c4c686e666060bcb",
+      "3c3e6d7cf12888d8"
+    ],
+    "whash": [
+      "00ffff7f1f0c2400",
+      "1c3c3c545cd4e5d9",
+      "fff3f3f3b00000e0",
+      "f9f999981c18d81e",
+      "fff3f3f3b00000e0",
+      "0000070f3ffffc7c"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 44.34405229499998,
+      "avg_fetch_time": 7.390675382499997,
+      "success_count": 6
+    }
+  },
+  "https://ls.qingting.fm/live/1650/64k.m3u8": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[hls @ 0x60ac5caf4f00] Opening 'https://ls-hw-ot.qtfm.cn/live/1650/64k/20261217/22/2905-148-295299.ts' for reading\n[hls @ 0x60ac5caf4f00] Opening 'https://ls-hw-ot.qtfm.cn/live/1650/64k/20261217/22/2911-648-295300.ts' for reading\n[hls @ 0x60ac5caf4f00] Could not find codec parameters for stream 1 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size\nConsider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options\n[in#0/hls @ 0x60ac5caf4c40] could not seek to position 36027.845\nInput #0, hls, from 'https://ls.qingting.fm/live/1650/64k.m3u8':\n  Duration: N/A, start: 36025.844622, bitrate: N/A\n  Program 0 \n    Metadata:\n      variant_bitrate : 0\n  Stream #0:0: Audio: aac (HE-AAC) ([15][0][0][0] / 0x000F), 48000 Hz, stereo, fltp, start 36025.844622\n    Metadata:\n      variant_bitrate : 0\n  Stream #0:1: Video: h264 ([27][0][0][0] / 0x001B), none, 90k tbr, 90k tbn\n    Metadata:\n      variant_bitrate : 0\nOutput #0, image2pipe, to 'pipe:':\n[out#0/image2pipe @ 0x60ac5d488880] Output file does not contain any stream\nError opening output file -.\nError opening output files: Invalid argument"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "http://t.061899.xyz/tl/tl.php?id=jbty": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 3,
+      "other_error_count": 0,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[tcp @ 0x56eea7f93140] Connection to tcp://cg2.hunancatv.cn:9090 failed: Connection timed out\n[in#0 @ 0x56eea7eaec40] Error opening input: Connection timed out\nError opening input file http://t.061899.xyz/tl/tl.php?id=jbty.\nError opening input files: Connection timed out"
+    },
+    "stats": {
+      "total_fetch_time": 0.0,
+      "avg_fetch_time": null,
+      "success_count": 0
+    }
+  },
+  "https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8": {
+    "phash": [
+      "d807a557dc545553",
+      "b5ab64d292644b2f",
+      "c3f03c78c3873c1d",
+      "c3f03c78c3873c1d",
+      "c3f03c78c3873c1d",
+      "c3f03c78c3873c1d"
+    ],
+    "ahash": [
+      "100318d8f8fcfeff",
+      "eb4b0b0f0f4e0282",
+      "c0c0003c3c000000",
+      "c0c0003c3c000000",
+      "c0c0003c3c000000",
+      "c0c0003c3c000000"
+    ],
+    "dhash": [
+      "b2ab70b1f1b0a0b2",
+      "db9353d65ada0606",
+      "8088166969164800",
+      "8088166969164800",
+      "8088166969164800",
+      "8088166969164800"
+    ],
+    "whash": [
+      "00031838f8f8feff",
+      "ef6b0b0f0f6e8282",
+      "80fcfcfc7c3c0000",
+      "80f3fcfc7c3c0000",
+      "80f3fcfc7c3c0000",
+      "80c03c7c7c7c3030"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 29.775360470000123,
+      "avg_fetch_time": 4.962560078333354,
+      "success_count": 6
+    }
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub": {
+    "phash": [
+      "d9e43d3922c36633",
+      "fb0938f207f40d36",
+      "c4d13b3e4c4c6967",
+      "d9e43d3922c36633",
+      "d4d83b274ecc68ac",
+      "d4d83b274ecc68ac"
+    ],
+    "ahash": [
+      "10da7a7cbc988808",
+      "08c938f8e0e0c0c0",
+      "00eef6fe761d0400",
+      "10da7a7cbc988808",
+      "00ccdefef7531200",
+      "00ccdefef7531200"
+    ],
+    "dhash": [
+      "3332d4c171521a38",
+      "191b535151131d19",
+      "318c84a4a5b57565",
+      "3332d4c171521a38",
+      "5998b4b4a4957464",
+      "5998b4b4a4957464"
+    ],
+    "whash": [
+      "10fafafcbcb89808",
+      "08d9f9f8f8e8e4c0",
+      "00eefefe775d0400",
+      "10fafafcbcb89808",
+      "00ccdffef7571200",
+      "00ccdffef7571200"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 12.075091871999916,
+      "avg_fetch_time": 2.012515311999986,
+      "success_count": 6
+    }
+  },
+  "http://173.208.234.146/live/vlxyj.m3u8": {
+    "phash": [
+      "c463c2c9303fe6ba",
+      "c463c2c9303fe6ba",
+      "c592b36bb569a40d",
+      "95d8952f4e276c58",
+      "95d8952f4e276c58",
+      "95dab168b6658a3c"
+    ],
+    "ahash": [
+      "787030183c7c7e7e",
+      "787030183c7c7e7e",
+      "7e7e7e7e3a38787e",
+      "3e7e7e7e7c32367e",
+      "3e7e7e7e7c32367e",
+      "7e7e3e7e3e78626e"
+    ],
+    "dhash": [
+      "d0e2e4b0f0e0e0f4",
+      "d0e2e4b0f0e0e0f4",
+      "d8dcf0f0f0e2e2f6",
+      "f0d890e4e4e6ceec",
+      "f0d890e4e4e6ceec",
+      "d0f0f0c4f4d0d6d4"
+    ],
+    "whash": [
+      "787030103c7e7e7e",
+      "787030103c7e7e7e",
+      "6e7e7e783830303a",
+      "1e7e7c3a70322636",
+      "1e7e7c3a70322636",
+      "5e5c3e3a3c60626e"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 16.34039735900012,
+      "avg_fetch_time": 2.7233995598333536,
+      "success_count": 6
+    }
+  },
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5": {
+    "phash": [
+      "e4d41bab130b3b63",
+      "e4d41bab130b3b63",
+      "e4d41bab130b3b63",
+      "e4d41bab130b3b63",
+      "e4d41bab130b3b63",
+      "ece54973903e0f07"
+    ],
+    "ahash": [
+      "50f2f2f2f3f17000",
+      "50f2f2f2f3f17000",
+      "50f2f2f2f3f17000",
+      "50f2f2f2f3f17000",
+      "50f2f2f2f3f17000",
+      "e0f033d747808018"
+    ],
+    "dhash": [
+      "b4a6a6a6a6e7e3e3",
+      "b4a6a6a6a6e7e3e3",
+      "b4a6a6a6a6e7e3e3",
+      "b4a6a6a6a6e7e3e3",
+      "b4a6a6a6a6e7e3e3",
+      "828226acac2028b0"
+    ],
+    "whash": [
+      "50f2f2f3f3f17000",
+      "50f2f2f3f3f17000",
+      "50f2f2f3f3f17000",
+      "50f2f2f3f3f17000",
+      "50f2f2f3f3f17000",
+      "e2f0f3d7f7808818"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 11.38917153400007,
+      "avg_fetch_time": 1.8981952556666783,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/huya/11352879": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x558d3f3f9c40] could not seek to position 157419.667\nInput #0, flv, from 'https://live.ottiptv.cc/huya/11352879':\n  Metadata:\n    displayWidth    : 0\n    displayHeight   : 0\n    fps             : 24\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 112.48.117.28\n    videosize       : 308120718\n    canSeekToEnd    : true\n    audiosize       : 56167756\n    lastkeyframelocation: 365243287\n    lastkeyframetimestamp: 3392\n    metadatacreator : Yet Another Metadata Injector for FLV - Version 1.9\n    server          : TLSS/2.0.0(qcloud)\n    server_version  : 2.0.0\n  Duration: N/A, start: 157410.667000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 157410.667000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, start 157410.689000\n  Stream #0:2: Video: h264 (High), yuv420p(progressive), 640x464 [SAR 1:1 DAR 40:29], 24 fps, 25 tbr, 1k tbn, start 157410.707000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[https @ 0x558d3f3fa4c0] Stream ends prematurely at 515700, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x558d3f3f9c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x558d3f40fe40] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 0\n    displayHeight   : 0\n    fps             : 24\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 112.48.117.28\n    videosize       : 308120718\n    canSeekToEnd    : true\n    audiosize       : 56167756\n    lastkeyframelocation: 365243287\n    lastkeyframetimestamp: 3392\n    metadatacreator : Yet Another Metadata Injector for FLV - Version 1.9\n    server          : TLSS/2.0.0(qcloud)\n    server_version  : 2.0.0\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 640x464 [SAR 1:1 DAR 40:29], q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x558d3f6b7f00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x558d3f6b7f00] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.37"
+    },
+    "stats": {
+      "total_fetch_time": 16.03969079600006,
+      "avg_fetch_time": 2.6732817993333433,
+      "success_count": 6
+    }
+  },
+  "http://live.ottiptv.cc/huya/26355860": {
+    "phash": [
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363"
+    ],
+    "ahash": [
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00"
+    ],
+    "dhash": [
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3"
+    ],
+    "whash": [
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 19.980350360000102,
+      "avg_fetch_time": 3.3300583933333505,
+      "success_count": 6
+    }
+  },
+  "https://live.metshop.top/huya/11602081": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x575944c34c40] could not seek to position 1020102.503\nInput #0, flv, from 'https://live.metshop.top/huya/11602081':\n  Metadata:\n    displayWidth    : 1280\n    displayHeight   : 720\n    fps             : 30\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.168\n    Server          : Tengine\n    publish_time_stamp: 1796497696\n    stream_id       : hs.direct.huya.com:huyalive:1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1_264\n    publish_time_ms : 1796497696248\n    fp_dispatch_expr_tag: \n    old_link_info   : (hs.direct.huya.com:huyalive:1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1)n.cn-wh8ef9.ezll_1303052,n.cn-56uylx.n1lf_3258650\n    encoder         : Lavf58.45.100\n    link_info       : n.cn-56uylx.n1lf_3258650,n.cn-56uylx.2ofi_1879506,n.cn-q6se50.0eat_613574,n.cn-q6se50.c2wb_2051555\n    server_version  : 2.0.0\n  Duration: 00:00:00.00, start: 1020093.503000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 1020093.503000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, 128 kb/s, start 1020093.511000\n  Stream #0:2: Video: h264 (Main), yuv420p(progressive), 1280x720, 1395 kb/s, 30 fps, 30 tbr, 1k tbn, start 1020093.569000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[h264 @ 0x575944db6a40] co located POCs unavailable\n[h264 @ 0x575944eb1580] mmco: unref short failure\n[h264 @ 0x575944eb1580] co located POCs unavailable\n[https @ 0x575944c354c0] Stream ends prematurely at 936164, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x575944c34c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x575944c4b240] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 1280\n    displayHeight   : 720\n    fps             : 30\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.168\n    Server          : Tengine\n    publish_time_stamp: 1796497696\n    stream_id       : hs.direct.huya.com:huyalive:1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1_264\n    publish_time_ms : 1796497696248\n    fp_dispatch_expr_tag: \n    old_link_info   : (hs.direct.huya.com:huyalive:1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1)n.cn-wh8ef9.ezll_1303052,n.cn-56uylx.n1lf_3258650\n    server_version  : 2.0.0\n    link_info       : n.cn-56uylx.n1lf_3258650,n.cn-56uylx.2ofi_1879506,n.cn-q6se50.0eat_613574,n.cn-q6se50.c2wb_2051555\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 1280x720, q=2-31, 200 kb/s, 30 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x575944ef2f00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x575944ef2f00] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.42"
+    },
+    "stats": {
+      "total_fetch_time": 11.720425782000234,
+      "avg_fetch_time": 1.953404297000039,
+      "success_count": 6
+    }
+  },
+  "http://192.151.150.154/live/gxgj.m3u8": {
+    "phash": [
+      "d4d83b274ecc68ac",
+      "d0d93b0f4e4c6cb4",
+      "fb8d387303ec0636",
+      "ef0938f207fc0e64",
+      "ef0938f207fc0e64",
+      "ef0938f207fc0e64"
+    ],
+    "ahash": [
+      "00ccdefef7531200",
+      "00ccdefef7570400",
+      "08b838f8ece0c0c0",
+      "088838f8f4e4e0c0",
+      "088838f8f4e4e0c0",
+      "088838f8f4e4e0c0"
+    ],
+    "dhash": [
+      "5998b4b4a4957464",
+      "619894b5a5b53564",
+      "1332625059091902",
+      "131a624049490903",
+      "131a624049490903",
+      "131a624049490903"
+    ],
+    "whash": [
+      "00ccdffef7571200",
+      "10ccdefff7550c00",
+      "08fafaf8ececc0c0",
+      "08eaf8f8fce4e0e0",
+      "08eaf8f8fce4e0e0",
+      "08eaf8f8fce4e0e0"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 13.041026646000091,
+      "avg_fetch_time": 2.173504441000015,
+      "success_count": 6
+    }
+  },
+  "https://live.metshop.top/huya/23865142": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x625a00bb8c40] could not seek to position 61431.485\nInput #0, flv, from 'https://live.metshop.top/huya/23865142':\n  Metadata:\n    displayWidth    : 1920\n    displayHeight   : 1080\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.158\n    Server          : Tengine\n    s_id            : 0\n    old_link_info   : (hs.direct.huya.com:huyalive:1199563481280-1199563481280-5444325008543318016-2399127086016-10057-A-0-1)n.cn-cn2277g1.42251_3880703,n.cn-56uylx.pewq_2424743\n    ab              : 0\n    fp_amode        : 0\n    major_brand     : isom\n    stream_id       : hs.direct.huya.com:huyalive:1199563481280-1199563481280-5444325008543318016-2399127086016-10057-A-0-1_264\n    publish_time_stamp: 1797456370\n    fp_vmode        : 0\n    link_info       : n.cn-56uylx.pewq_2424743,n.cn-56uylx.fncw_3563646,n.cn-q6se50.yu1p_634178,n.cn-q6se50.q4cm_1085771\n    p_id            : 0\n    fp_dispatch_expr_tag: \n    publish_time_ms : 1797456375942\n    compatible_brands: isomiso2avc1mp41\n    h_id            : 0\n    fp_nb           : 0\n    e_id            : 0\n    minor_version   : 512\n    encoder         : Lavf58.45.100\n    fp_coderate     : 1613190\n    server_version  : 2.0.0\n  Duration: 00:00:00.00, start: 61426.485000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 61426.485000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, start 61426.490000\n  Stream #0:2: Video: h264 (High), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 25 tbr, 1k tbn, start 61426.565000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[h264 @ 0x625a00ca8140] mmco: unref short failure\n[https @ 0x625a00bb94c0] Stream ends prematurely at 521495, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x625a00bb8c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x625a00bcf640] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 1920\n    displayHeight   : 1080\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.158\n    Server          : Tengine\n    s_id            : 0\n    old_link_info   : (hs.direct.huya.com:huyalive:1199563481280-1199563481280-5444325008543318016-2399127086016-10057-A-0-1)n.cn-cn2277g1.42251_3880703,n.cn-56uylx.pewq_2424743\n    ab              : 0\n    fp_amode        : 0\n    major_brand     : isom\n    stream_id       : hs.direct.huya.com:huyalive:1199563481280-1199563481280-5444325008543318016-2399127086016-10057-A-0-1_264\n    publish_time_stamp: 1797456370\n    fp_vmode        : 0\n    link_info       : n.cn-56uylx.pewq_2424743,n.cn-56uylx.fncw_3563646,n.cn-q6se50.yu1p_634178,n.cn-q6se50.q4cm_1085771\n    p_id            : 0\n    fp_dispatch_expr_tag: \n    publish_time_ms : 1797456375942\n    compatible_brands: isomiso2avc1mp41\n    h_id            : 0\n    fp_nb           : 0\n    e_id            : 0\n    minor_version   : 512\n    server_version  : 2.0.0\n    fp_coderate     : 1613190\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x625a00e76f00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x625a00e76f00] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.59"
+    },
+    "stats": {
+      "total_fetch_time": 5.043577037000091,
+      "avg_fetch_time": 2.5217885185000455,
+      "success_count": 2
+    }
+  },
+  "http://www.guzhenm.com:7004/hls/hd-live.m3u8": {
+    "phash": [
+      "a9d466a696c35399",
+      "a9d566a696c35299",
+      "f2c63c6406fc5e89",
+      "d1c93766322356ad",
+      "f1d32c661c275e25",
+      "d1d32c665ba4568d"
+    ],
+    "ahash": [
+      "731b5b1f1f030101",
+      "735b3f1f1f030101",
+      "f2ecfcfc6cc0c302",
+      "e0f8f8f8f8e0c0c0",
+      "e0e8fcece0e0e0c8",
+      "e0e8f8f8e8e0c0c8"
+    ],
+    "dhash": [
+      "a6b2d2f276674363",
+      "a6b2d2f27a634353",
+      "a42969e9c98d9a1a",
+      "90929090908c9a92",
+      "869ad8d880858a92",
+      "849a909090849292"
+    ],
+    "whash": [
+      "f71b7b1f1f032101",
+      "771b7f1f1f032101",
+      "f4ecfcfc6cc0c300",
+      "e8f8f8f8f8e0e0c0",
+      "e0ecfcece8e0e0c8",
+      "e0e8f8f8e8e0f0d8"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 34.866269842000065,
+      "avg_fetch_time": 5.811044973666678,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/huya/23824164": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x5b0442937c40] could not seek to position 69499.868\nInput #0, flv, from 'https://live.ottiptv.cc/huya/23824164':\n  Metadata:\n    displayWidth    : 1274\n    displayHeight   : 670\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.158\n    Server          : Tengine\n    encoder         : Lavf58.20.100\n    link_info       : n.cn-cn3838g1.66424_2659776,n.cn-cn3838g1.66426_3501017,n.cn-cn3837g1.66341_3368341,n.cn-cn3837g1.66343_1717740\n    publish_time_ms : 1797429610057\n    fp_dispatch_expr_tag: \n    stream_id       : tx.flv.huya.com:huyalive:1199561240999-1199561240999-5434703074914467840-2399122605454-10057-A-0-1_264\n  Duration: 00:00:00.00, start: 69490.868000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 69490.868000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, 128 kb/s, start 69490.886000\n  Stream #0:2: Video: h264 (High), yuv420p(progressive), 1274x670, 2786 kb/s, 25 fps, 25 tbr, 1k tbn, start 69490.908000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[h264 @ 0x5b0442b23300] Missing reference picture, default is 0\n[h264 @ 0x5b0442a65b00] reference picture missing during reorder\n    Last message repeated 3 times\n[h264 @ 0x5b0442a65b00] Missing reference picture, default is 0\n[h264 @ 0x5b0442a27140] Missing reference picture, default is 65560\n[h264 @ 0x5b04429ffd80] Missing reference picture, default is 65560\n[h264 @ 0x5b0442a44640] reference picture missing during reorder\n    Last message repeated 1 times\n[h264 @ 0x5b0442a44640] Missing reference picture, default is 65560\n    Last message repeated 1 times\n[h264 @ 0x5b0442a27140] reference picture missing during reorder\n[h264 @ 0x5b0442a27140] Missing reference picture, default is 65566\n[https @ 0x5b04429384c0] Stream ends prematurely at 2521020, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x5b0442937c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x5b044294e440] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 1274\n    displayHeight   : 670\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.158\n    Server          : Tengine\n    stream_id       : tx.flv.huya.com:huyalive:1199561240999-1199561240999-5434703074914467840-2399122605454-10057-A-0-1_264\n    link_info       : n.cn-cn3838g1.66424_2659776,n.cn-cn3838g1.66426_3501017,n.cn-cn3837g1.66341_3368341,n.cn-cn3837g1.66343_1717740\n    publish_time_ms : 1797429610057\n    fp_dispatch_expr_tag: \n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 1274x670, q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x5b0442bf5f00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x5b0442bf5f00] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.29"
+    },
+    "stats": {
+      "total_fetch_time": 12.576206187999901,
+      "avg_fetch_time": 2.09603436466665,
+      "success_count": 6
+    }
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub": {
+    "phash": [
+      "c5e73e3839313907",
+      "c5e73e3839313907",
+      "c5e73e3839313907",
+      "c5e73e3839313907",
+      "c5e73e3839313907",
+      "c5e73e3839313907"
+    ],
+    "ahash": [
+      "1030787878383838",
+      "1030787878383838",
+      "1030787878383838",
+      "1030787878383838",
+      "1030787878383838",
+      "1030787878383838"
+    ],
+    "dhash": [
+      "a6e4c0d0d0f0e4f0",
+      "a6e4c0d0d0f0e4f0",
+      "a6e4c0d0d0f0e4f0",
+      "a6e4c0d0d0f0e4f0",
+      "a6e4c0d0d0f0e4f0",
+      "a6e4c0d0d0f0e4f0"
+    ],
+    "whash": [
+      "307c787878787e38",
+      "307c787878787e38",
+      "307c787878787e38",
+      "307c787878787e38",
+      "307c787878787e38",
+      "307c787878787e38"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 10.432736147000014,
+      "avg_fetch_time": 1.7387893578333358,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/huya/29465849": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x5ec5bc4c0c40] could not seek to position 43882.344\nInput #0, flv, from 'https://live.ottiptv.cc/huya/29465849':\n  Metadata:\n    displayWidth    : 1920\n    displayHeight   : 1080\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.157\n    Server          : Tengine\n    fp_nb           : 0\n    stream_id       : hs.direct.huya.com:huyalive:1239543150205-1239543150205-11134998882939830272-2479086423866-10057-A-0-1_264\n    minor_version   : 512\n    h_id            : 0\n    link_info       : n.cn-twxzd4.vzk2_997362,n.cn-56uylx.7g2f_3703339,n.cn-56uylx.igpa_3293647,n.cn-fv1o3l.7yuy_929888,n.cn-fv1o3l.kogu_2115191\n    publish_time_stamp: 1797473931\n    p_id            : 0\n    fp_coderate     : 3779751\n    compatible_brands: isomiso2avc1mp41\n    fp_amode        : 0\n    encoder         : Lavf58.45.100\n    fp_vmode        : 0\n    publish_time_ms : 1797473937621\n    fp_dispatch_expr_tag: \n    e_id            : 0\n    major_brand     : isom\n    ab              : 0\n    s_id            : 0\n    old_link_info   : (hs.direct.huya.com:huyalive:1239543150205-1239543150205-11134998882939830272-2479086423866-10057-A-0-1)n.cn-cn4018g1.68689_1817707,n.cn-twxzd4.vzk2_997362\n    server_version  : 2.0.0\n  Duration: 00:00:00.00, start: 43873.344000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 43873.344000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, start 43873.363000\n  Stream #0:2: Video: h264 (High), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 25 fps, 25 tbr, 1k tbn, start 43873.424000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[https @ 0x5ec5bc4c14c0] Stream ends prematurely at 2205023, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x5ec5bc4c0c40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x5ec5bc4d7640] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 1920\n    displayHeight   : 1080\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.157\n    Server          : Tengine\n    fp_nb           : 0\n    stream_id       : hs.direct.huya.com:huyalive:1239543150205-1239543150205-11134998882939830272-2479086423866-10057-A-0-1_264\n    minor_version   : 512\n    h_id            : 0\n    link_info       : n.cn-twxzd4.vzk2_997362,n.cn-56uylx.7g2f_3703339,n.cn-56uylx.igpa_3293647,n.cn-fv1o3l.7yuy_929888,n.cn-fv1o3l.kogu_2115191\n    publish_time_stamp: 1797473931\n    p_id            : 0\n    fp_coderate     : 3779751\n    compatible_brands: isomiso2avc1mp41\n    fp_amode        : 0\n    server_version  : 2.0.0\n    fp_vmode        : 0\n    publish_time_ms : 1797473937621\n    fp_dispatch_expr_tag: \n    e_id            : 0\n    major_brand     : isom\n    ab              : 0\n    s_id            : 0\n    old_link_info   : (hs.direct.huya.com:huyalive:1239543150205-1239543150205-11134998882939830272-2479086423866-10057-A-0-1)n.cn-cn4018g1.68689_1817707,n.cn-twxzd4.vzk2_997362\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\nframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.00    \r[out#0/image2pipe @ 0x5ec5bc5d00c0] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x5ec5bc5d00c0] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.00"
+    },
+    "stats": {
+      "total_fetch_time": 17.299918290000278,
+      "avg_fetch_time": 2.8833197150000465,
+      "success_count": 6
+    }
+  },
+  "http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub": {
+    "phash": [
+      "af9b982de944c692",
+      "cc705afc37070d17",
+      "cc705afc37070d17",
+      "cc705afc37070d17",
+      "cc705afc37070d17",
+      "d82066f118ce33df"
+    ],
+    "ahash": [
+      "ff89a7a3a3a302df",
+      "00d0383bffb83818",
+      "00d0383bffb83818",
+      "00d0383bffb83818",
+      "00d0383bffb83818",
+      "0081089d1fe7fc18"
+    ],
+    "dhash": [
+      "335b4d47575666bb",
+      "b129b3632223e260",
+      "b129b3632223e260",
+      "b129b3632223e260",
+      "b129b3632223e260",
+      "93b3393331de2130"
+    ],
+    "whash": [
+      "df89a5a1a3a300df",
+      "00f079b1ffb93838",
+      "00f079b1ffb93838",
+      "00f079b1ffb93838",
+      "00f079b1ffb93838",
+      "00811d9d9feffc18"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 15.416906422000125,
+      "avg_fetch_time": 2.5694844036666873,
+      "success_count": 6
+    }
+  },
+  "https://live.ottiptv.cc/huya/11342413": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x55bd93a2cc40] could not seek to position 69572.543\nInput #0, flv, from 'https://live.ottiptv.cc/huya/11342413':\n  Metadata:\n    displayWidth    : 640\n    displayHeight   : 432\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.163\n    Server          : Tengine\n    link_info       : n.cn-5akwt0.3281_3611644,n.cn-5akwt0.6yi5_3884534,n.cn-l72a5u.5sqx_2257478\n    publish_time_ms : 1797429578627\n    encoder         : Lavf58.20.100\n    stream_id       : tx.flv.huya.com:huyalive:1449588921-1449588921-6225937008338927616-2789274526-10057-A-0-1_264\n    fp_dispatch_expr_tag: \n  Duration: 00:00:00.00, start: 69563.543000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 69563.543000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, 128 kb/s, start 69563.557000\n  Stream #0:2: Video: h264 (High), yuv420p(progressive), 640x432 [SAR 1:1 DAR 40:27], 711 kb/s, 25 fps, 25 tbr, 1k tbn, start 69563.583000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[h264 @ 0x55bd93af7400] co located POCs unavailable\n[h264 @ 0x55bd93d55480] co located POCs unavailable\n[h264 @ 0x55bd93beaf80] reference picture missing during reorder\n[h264 @ 0x55bd93beaf80] Missing reference picture, default is 2\n[https @ 0x55bd93a2d4c0] Stream ends prematurely at 752763, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x55bd93a2cc40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x55bd93cba780] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 640\n    displayHeight   : 432\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.163\n    Server          : Tengine\n    link_info       : n.cn-5akwt0.3281_3611644,n.cn-5akwt0.6yi5_3884534,n.cn-l72a5u.5sqx_2257478\n    publish_time_ms : 1797429578627\n    fp_dispatch_expr_tag: \n    stream_id       : tx.flv.huya.com:huyalive:1449588921-1449588921-6225937008338927616-2789274526-10057-A-0-1_264\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 640x432 [SAR 1:1 DAR 40:27], q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x55bd93c60e00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x55bd93c60e00] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.52"
+    },
+    "stats": {
+      "total_fetch_time": 8.45218861100011,
+      "avg_fetch_time": 1.4086981018333518,
+      "success_count": 6
+    }
+  },
+  "https://jwcdnqx.hebyun.com.cn/live/SXTV1/1500k/tzwj_video.m3u8": {
+    "phash": [
+      "ada5fd185ad801cb",
+      "fc91a8a5b4b501ed",
+      "cb66f255d8382c2d",
+      "f3338e4334cf2629",
+      "f3338e4334cf2629",
+      "f685e9737218087e"
+    ],
+    "ahash": [
+      "fff3631100009090",
+      "9f8e8086c2c0c0c0",
+      "e0f011f87978f9f9",
+      "efc7c3c0c0e0f8f5",
+      "efc7c3c0c0e0f8f5",
+      "ffff3f1680008080"
+    ],
+    "dhash": [
+      "9286c6b765a72333",
+      "3634192c26541425",
+      "80ca2391d3d31311",
+      "09191f1e9cc42125",
+      "09191f1e9cc42125",
+      "48c6f6242ce90925"
+    ],
+    "whash": [
+      "fff7f3d310009098",
+      "9f8e8c96d2d2f2c0",
+      "e0f010587878f9fd",
+      "edc7c3c0c0e0f8f4",
+      "edc7c3c0c0e0f8f4",
+      "ffffff1e84008080"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 34.65268612000011,
+      "avg_fetch_time": 5.775447686666685,
+      "success_count": 6
+    }
+  },
+  "http://live.ottiptv.cc/huya/20985836": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 3,
+      "final_error": "ffmpeg error: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers\n  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)\n  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared\n  libavutil      60.  8.100 / 60.  8.100\n  libavcodec     62. 11.100 / 62. 11.100\n  libavformat    62.  3.100 / 62.  3.100\n  libavdevice    62.  1.100 / 62.  1.100\n  libavfilter    11.  4.100 / 11.  4.100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[in#0/flv @ 0x6436ba69cc40] could not seek to position 72223.270\nInput #0, flv, from 'http://live.ottiptv.cc/huya/20985836':\n  Metadata:\n    displayWidth    : 1920\n    displayHeight   : 1080\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.166\n    Server          : Tengine\n    major_brand     : isom\n    e_id            : 0\n    publish_time_ms : 1797492129648\n    publish_time_stamp: 1797445594\n    ab              : 0\n    fp_vmode        : 0\n    fp_amode        : 0\n    s_id            : 0\n    compatible_brands: isomiso2avc1mp41\n    link_info       : n.cn-twxzd4.0lf6_1346007,n.cn-twxzd4.myji_1612667,n.cn-fv1o3l.92lh_2334543,n.cn-fv1o3l.csay_284883\n    encoder         : Lavf58.45.100\n    fp_coderate     : 6283800\n    h_id            : 0\n    p_id            : 0\n    stream_id       : hs.direct.huya.com:huyalive:1099531752693-1099531752693-86435860349714432-2199063628842-10057-A-0-1_264\n    old_link_info   : (hs.direct.huya.com:huyalive:1099531752693-1099531752693-86435860349714432-2199063628842-10057-A-0-1)n.cn-cn4018g1.68687_4185193,n.cn-twxzd4.0lf6_1346007\n    fp_nb           : 0\n    fp_dispatch_expr_tag: \n    minor_version   : 512\n    server_version  : 2.0.0\n  Duration: 00:00:00.00, start: 72214.270000, bitrate: N/A\n  Stream #0:0: Subtitle: text, start 72214.270000\n  Stream #0:1: Audio: aac (LC), 44100 Hz, stereo, fltp, start 72214.279000\n  Stream #0:2: Video: h264 (High), yuv420p(tv, bt709, progressive), 1912x1080 [SAR 4064:4063 DAR 4064:2295], 25 fps, 25 tbr, 1k tbn, start 72214.350000\nStream mapping:\n  Stream #0:2 -> #0:0 (h264 (native) -> png (native))\nPress [q] to stop, [?] for help\n[http @ 0x6436ba69d4c0] Stream ends prematurely at 2743476, should be 18446744073709551615\n    Last message repeated 1 times\n[in#0/flv @ 0x6436ba69cc40] Error during demuxing: Input/output error\n[vf#0:0 @ 0x6436ba6b3700] No filtered frames for output stream, trying to initialize anyway.\nOutput #0, image2pipe, to 'pipe:':\n  Metadata:\n    displayWidth    : 1920\n    displayHeight   : 1080\n    fps             : 25\n    profile         : \n    level           : \n    videocodecreal  : 0\n    cdn_ip          : 155.102.130.166\n    Server          : Tengine\n    major_brand     : isom\n    e_id            : 0\n    publish_time_ms : 1797492129648\n    publish_time_stamp: 1797445594\n    ab              : 0\n    fp_vmode        : 0\n    fp_amode        : 0\n    s_id            : 0\n    compatible_brands: isomiso2avc1mp41\n    link_info       : n.cn-twxzd4.0lf6_1346007,n.cn-twxzd4.myji_1612667,n.cn-fv1o3l.92lh_2334543,n.cn-fv1o3l.csay_284883\n    server_version  : 2.0.0\n    fp_coderate     : 6283800\n    h_id            : 0\n    p_id            : 0\n    stream_id       : hs.direct.huya.com:huyalive:1099531752693-1099531752693-86435860349714432-2199063628842-10057-A-0-1_264\n    old_link_info   : (hs.direct.huya.com:huyalive:1099531752693-1099531752693-86435860349714432-2199063628842-10057-A-0-1)n.cn-cn4018g1.68687_4185193,n.cn-twxzd4.0lf6_1346007\n    fp_nb           : 0\n    fp_dispatch_expr_tag: \n    minor_version   : 512\n    encoder         : Lavf62.3.100\n  Stream #0:0: Video: png, rgb24(progressive), 1912x1080 [SAR 4064:4063 DAR 4064:2295], q=2-31, 200 kb/s, 25 fps, 1k tbn\n    Metadata:\n      encoder         : Lavc62.11.100 png\n[out#0/image2pipe @ 0x6436ba936d80] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\n[out#0/image2pipe @ 0x6436ba936d80] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)\nframe=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.76"
+    },
+    "stats": {
+      "total_fetch_time": 10.490640026999927,
+      "avg_fetch_time": 2.6226600067499817,
+      "success_count": 4
+    }
+  },
+  "https://goodiptv.club/douyu/6091425": {
+    "phash": [
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363"
+    ],
+    "ahash": [
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00"
+    ],
+    "dhash": [
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3"
+    ],
+    "whash": [
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00"
+    ],
+    "error": {
+      "fail_count": 0,
+      "timeout_count": 0,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 28.689222801999904,
+      "avg_fetch_time": 4.78153713366665,
+      "success_count": 6
+    }
+  },
+  "https://live.metshop.top/douyu/3949681": {
+    "phash": [
+      "8e3eb123cef1610e",
+      "f24629c96f169237",
+      "800f2f38e78f78c3",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363"
+    ],
+    "ahash": [
+      "000000bc30c7ffff",
+      "000006c6feffdfff",
+      "00000c7fffcfffff",
+      "787a6070607c3c00",
+      "787a6070607c3c00",
+      "787a6070607c3c00"
+    ],
+    "dhash": [
+      "4e2e2e65600f9ac4",
+      "c2c48c0c8c893f37",
+      "7fe1d8e48c94cc83",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3"
+    ],
+    "whash": [
+      "000000bd30ffffff",
+      "00000404feffdfff",
+      "0000003e7fc7fff7",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00"
+    ],
+    "error": {
+      "fail_count": 1,
+      "timeout_count": 1,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 61.81435963399963,
+      "avg_fetch_time": 6.181435963399963,
+      "success_count": 10
+    }
+  },
+  "https://www.goodiptv.club/douyu/5907076": {
+    "phash": [
+      "85f1f374798e0e06",
+      "89395666a4d99997",
+      "ecca1316513d3e53",
+      "d6f9b3cc71cc2481",
+      "c1c1c19d7e666363",
+      "c1c1c19d7e666363"
+    ],
+    "ahash": [
+      "c2e33f1b18120628",
+      "0000fffff7f30000",
+      "00fffbd1c0910200",
+      "fe9e141010343e06",
+      "787a6070607c3c00",
+      "787a6070607c3c00"
+    ],
+    "dhash": [
+      "9e9aebf3b2e6a459",
+      "100433b2ef23e869",
+      "b4e383132227aad4",
+      "38386c246464646c",
+      "d6d2c3c3c1c8d8c3",
+      "d6d2c3c3c1c8d8c3"
+    ],
+    "whash": [
+      "c2eb3f1b1b161638",
+      "0000ffffffff0000",
+      "14fffff3d0930200",
+      "febe14141c3c3e16",
+      "7a7f6070647e7e00",
+      "7a7f6070647e7e00"
+    ],
+    "error": {
+      "fail_count": 1,
+      "timeout_count": 1,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": null
+    },
+    "stats": {
+      "total_fetch_time": 82.33140499400031,
+      "avg_fetch_time": 8.233140499400031,
+      "success_count": 10
+    }
+  },
+  "https://live.ottiptv.cc/yy/1351814644": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 3,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": "ffmpeg error: Timeout after 15s"
+    },
+    "stats": {
+      "total_fetch_time": 64.95957592800005,
+      "avg_fetch_time": 5.413297994000004,
+      "success_count": 12
+    }
+  },
+  "https://live.ottiptv.cc/yy/1382749903": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 3,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": "ffmpeg error: Timeout after 15s"
+    },
+    "stats": {
+      "total_fetch_time": 70.87666250300015,
+      "avg_fetch_time": 5.906388541916679,
+      "success_count": 12
+    }
+  },
+  "https://live.ottiptv.cc/yy/1354490667": {
+    "phash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ahash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "dhash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "whash": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "error": {
+      "fail_count": 3,
+      "timeout_count": 3,
+      "network_error_count": 0,
+      "other_error_count": 0,
+      "final_error": "ffmpeg error: Timeout after 15s"
+    },
+    "stats": {
+      "total_fetch_time": 63.134516219999796,
+      "avg_fetch_time": 5.261209684999983,
+      "success_count": 12
+    }
+  }
+}
